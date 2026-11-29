@@ -1,0 +1,134 @@
+{
+ "takeaways": [
+  {
+   "emoji": "",
+   "text": "Residential virtual power plants (VPPs) are spreading in the US, so Axle's model has proven peers.",
+   "id": 6
+  },
+  {
+   "emoji": "",
+   "text": "Italy sees storage as the route to lower prices, so it may be an Axle target.",
+   "id": 1
+  },
+  {
+   "emoji": "",
+   "text": "Utilities are giving away home batteries in pilots, so partner-led pilots are the common entry route.",
+   "id": 7
+  }
+ ],
+ "top3": [
+  {
+   "id": 6,
+   "headline": "Michigan gets first residential virtual power plant",
+   "bullets": [
+    "Veridian launched Michigan's first residential virtual power plant (VPP).",
+    "It pools home devices to give flexibility to the grid."
+   ],
+   "why": "Shows home-device VPPs are spreading to new US states, with new rivals appearing.",
+   "use": "Add Veridian to your competitor map and mention US VPP growth in interviews.",
+   "use_link": {
+    "kind": "linkedin",
+    "id": 0,
+    "query": "Veridian"
+   },
+   "country": "United States",
+   "wiki": "Battery storage power station",
+   "paywall": false,
+   "img": "img/2026-11-29-1.jpg",
+   "credit": "Photo: Wikipedia"
+  },
+  {
+   "id": 7,
+   "headline": "National Grid offers free home battery pilot",
+   "bullets": [
+    "National Grid launched a no-cost home battery pilot near Fall River.",
+    "Pilot is in the Fall River area of Massachusetts."
+   ],
+   "why": "A grid operator runs a pilot with free batteries, which is the partner model Axle seeks.",
+   "use": "Use this as an example of utility-led pilot design when discussing partnerships.",
+   "use_link": {
+    "kind": "article",
+    "id": 7,
+    "query": ""
+   },
+   "country": "United States",
+   "wiki": "Home energy storage",
+   "paywall": false,
+   "img": "img/2026-11-29-2.jpg",
+   "credit": "Photo: Wikipedia"
+  },
+  {
+   "id": 1,
+   "headline": "Ember: storage can cut Italy's power prices",
+   "bullets": [
+    "Ember Energy argues energy storage can lower Italian power prices.",
+    "Italy is a possible market for flexibility providers."
+   ],
+   "why": "Italy's price pain creates demand for flexibility, which could make it an Axle target market.",
+   "use": "Cite this when asked which European countries Axle should consider next.",
+   "use_link": {
+    "kind": "article",
+    "id": 1,
+    "query": ""
+   },
+   "country": "Italy",
+   "wiki": "Battery storage power station",
+   "paywall": false,
+   "img": "img/2026-11-29-3.jpg",
+   "credit": "Photo: Wikipedia"
+  }
+ ],
+ "moves": [
+  {
+   "text": "Read the Ember Italy storage piece and note three market facts for an Axle country shortlist.",
+   "link": {
+    "kind": "article",
+    "id": 1,
+    "query": ""
+   }
+  },
+  {
+   "text": "Follow National Grid US on LinkedIn and comment on the pilot with your NESO flexibility view.",
+   "link": {
+    "kind": "linkedin",
+    "id": 0,
+    "query": "National Grid"
+   }
+  },
+  {
+   "text": "Read a 5-minute explainer on FERC 2222 (US rule opening grids to aggregated devices).",
+   "link": {
+    "kind": "google",
+    "id": 0,
+    "query": "FERC Order 2222 explained distributed energy resource aggregation"
+   }
+  }
+ ],
+ "learn": {
+  "title": "Pilot design for flexibility startups",
+  "bullets": [
+   "Start small: one partner, one device type, one clear question to test.",
+   "Set success numbers first: revenue per device, user opt-out rate, response accuracy.",
+   "Plan the exit: a pilot should end with a go or no-go for scale."
+  ],
+  "so_what": "Axle's expansion role means running pilots, so a clear design shows you can deliver quickly.",
+  "topic": "Pilot design",
+  "wiki": "Pilot experiment",
+  "link": {
+   "kind": "wikipedia",
+   "id": 0,
+   "query": "Pilot experiment"
+  },
+  "img": "img/2026-11-29-4.jpg",
+  "credit": "Photo: Wikipedia"
+ },
+ "interview": {
+  "question": "How would you pilot Axle in a new country?",
+  "answer": [
+   "Pick one partner utility, like a free battery pilot, to share risk.",
+   "Check market access first, using my Ofgem and NESO rules experience.",
+   "Model revenue per device early, as I did in Cornwall Insight work."
+  ]
+ },
+ "sections": []
+}
