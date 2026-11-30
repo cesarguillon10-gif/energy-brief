@@ -1,0 +1,134 @@
+{
+ "interview": {
+  "question": "How would you rank new countries for Axle's home flexibility launch?",
+  "answer": [
+   "Score each market on rules, market access, device mix and revenue per device.",
+   "Use my NESO and Ofgem work on market access and BM rules.",
+   "Start with a small pilot with a supplier partner to test the numbers."
+  ]
+ },
+ "learn": {
+  "title": "Device APIs: how software controls home devices",
+  "bullets": [
+   "Most cars, chargers and heat pumps expose a cloud API (software link) from the maker.",
+   "Aggregators connect through the maker's cloud or through a middle layer like Enode.",
+   "Data quality and delays decide how reliably a device can sell flexibility."
+  ],
+  "so_what": "Device access decides which countries and partners Axle can launch with, so you can ask sharp questions on integration.",
+  "topic": "Device APIs",
+  "wiki": "Application programming interface",
+  "link": {
+   "kind": "wikipedia",
+   "id": 0,
+   "query": "Application programming interface"
+  },
+  "img": "img/2026-11-30-4.jpg",
+  "credit": "Photo: Wikipedia"
+ },
+ "moves": [
+  {
+   "text": "Read Enel X's Arriva VPP news and note how it sells depot flexibility; prepare a comparison with Axle.",
+   "link": {
+    "kind": "article",
+    "id": 4,
+    "query": ""
+   }
+  },
+  {
+   "text": "Follow Enel X on LinkedIn and comment on the Arriva deal with your NESO flexibility view.",
+   "link": {
+    "kind": "linkedin",
+    "id": 0,
+    "query": "Enel X"
+   }
+  },
+  {
+   "text": "Skim Volkswagen's German plug-in payment scheme; list which supplier or grid partners could sit behind it.",
+   "link": {
+    "kind": "article",
+    "id": 39,
+    "query": ""
+   }
+  }
+ ],
+ "takeaways": [
+  {
+   "emoji": "",
+   "text": "Enel X signs Arriva bus depots into its VPP, so competitors are winning fleet flexibility.",
+   "id": 4
+  },
+  {
+   "emoji": "",
+   "text": "Volkswagen will pay German EV owners to plug in, so carmakers now compete for flexibility.",
+   "id": 39
+  },
+  {
+   "emoji": "",
+   "text": "Record NESO grid warnings in GB show rising demand for paid demand-side response.",
+   "id": 41
+  }
+ ],
+ "top3": [
+  {
+   "id": 4,
+   "headline": "Arriva joins Enel X virtual power plant",
+   "bullets": [
+    "Nine Arriva depots enrolled, including Thurmaston and eight London sites.",
+    "Another outlet reports up to 12 MW of flexibility offered."
+   ],
+   "why": "A big competitor is winning GB EV fleet flexibility, an area close to Axle's charger business.",
+   "use": "Add Enel X to your competitor map; expect an interview question on it.",
+   "use_link": {
+    "kind": "article",
+    "id": 4,
+    "query": ""
+   },
+   "country": "United Kingdom",
+   "wiki": "Electric bus",
+   "paywall": false,
+   "img": "img/2026-11-30-1.jpg",
+   "credit": ""
+  },
+  {
+   "id": 39,
+   "headline": "Volkswagen pays German EV owners to plug in",
+   "bullets": [
+    "Payment goes to German EV owners who leave cars plugged into the grid.",
+    "Report gives no further scheme details in this summary."
+   ],
+   "why": "Carmakers are selling flexibility themselves, which could be a rival or a partner for Axle.",
+   "use": "Cite this in interviews as proof home flexibility is going mainstream in Germany.",
+   "use_link": {
+    "kind": "article",
+    "id": 39,
+    "query": ""
+   },
+   "country": "Germany",
+   "wiki": "Charging station",
+   "paywall": false,
+   "img": "img/2026-11-30-2.jpg",
+   "credit": "Photo: Wikipedia"
+  },
+  {
+   "id": 41,
+   "headline": "Paid to cut use during grid warnings",
+   "bullets": [
+    "Households with a smart meter can sign up to get paid.",
+    "NESO issued record grid warnings in Britain."
+   ],
+   "why": "Strained GB grid raises demand for household flexibility, Axle's home market.",
+   "use": "Link this to your NESO experience when asked about GB demand-side response.",
+   "use_link": {
+    "kind": "article",
+    "id": 41,
+    "query": ""
+   },
+   "country": "United Kingdom",
+   "wiki": "Smart meter",
+   "paywall": false,
+   "img": "img/2026-11-30-3.jpg",
+   "credit": "Photo: Wikipedia"
+  }
+ ],
+ "sections": []
+}
