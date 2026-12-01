@@ -1,0 +1,174 @@
+{
+ "interview": {
+  "question": "Which country should Axle enter first, and why?",
+  "answer": [
+   "Pick Germany: big home device base, and rooftop solar rules are changing now.",
+   "Check market access first: balancing rules, grid operator contacts, and supplier partners.",
+   "Use my NESO and Cornwall Insight work to model revenue per device quickly."
+  ]
+ },
+ "learn": {
+  "title": "US home batteries: FERC 2222 and ERCOT ADER",
+  "bullets": [
+   "FERC 2222 (US federal order) lets small devices join wholesale markets as a group.",
+   "ERCOT (Texas grid operator) runs ADER, a pilot paying home batteries for grid help.",
+   "Suppliers like Vistra sit between the homeowner and the market, as in GB."
+  ],
+  "so_what": "This helps you explain how Axle could earn from home batteries in the US, and why Texas is early.",
+  "topic": "US: FERC 2222 and ERCOT ADER",
+  "wiki": "Battery storage power station",
+  "link": {
+   "kind": "google",
+   "id": 0,
+   "query": "ERCOT ADER aggregated distributed energy resource pilot explained"
+  },
+  "img": "img/2026-12-01-6.jpg",
+  "credit": "Photo: Wikipedia"
+ },
+ "moves": [
+  {
+   "text": "Read a 5-minute summary of ERCOT's ADER pilot; Enphase and Vistra make Texas a live case.",
+   "link": {
+    "kind": "google",
+    "id": 0,
+    "query": "ERCOT ADER aggregated distributed energy resource pilot explained"
+   }
+  },
+  {
+   "text": "Follow Enel X on LinkedIn; note how it packages depots into a virtual power plant.",
+   "link": {
+    "kind": "linkedin",
+    "id": 0,
+    "query": "Enel X"
+   }
+  },
+  {
+   "text": "Look up Reonic and write two lines on why installer software matters to Axle.",
+   "link": {
+    "kind": "article",
+    "id": 116,
+    "query": ""
+   }
+  }
+ ],
+ "takeaways": [
+  {
+   "emoji": "",
+   "text": "Enphase and Vistra team up in Texas, so device makers and suppliers now bundle flexibility.",
+   "id": 38
+  },
+  {
+   "emoji": "",
+   "text": "GB is getting new market rule powers, so your policy view is a real edge.",
+   "id": 62
+  },
+  {
+   "emoji": "",
+   "text": "Germany changes rooftop solar rules, so check it as an early Axle market.",
+   "id": 1
+  }
+ ],
+ "top3": [
+  {
+   "id": 38,
+   "headline": "Enphase and Vistra expand home batteries in Texas",
+   "bullets": [
+    "Enphase and Vistra partner to widen whole-home battery access in Texas.",
+    "Vistra is a retail supplier; Enphase makes home batteries."
+   ],
+   "why": "Device maker plus supplier deals show the partner model Axle may copy in new countries.",
+   "use": "Cite this in interviews as proof that supplier and device-maker partnerships drive home flexibility.",
+   "use_link": {
+    "kind": "article",
+    "id": 38,
+    "query": ""
+   },
+   "country": "United States",
+   "wiki": "Tesla Powerwall",
+   "paywall": false,
+   "img": "img/2026-12-01-1.jpg",
+   "credit": "Photo: Wikipedia"
+  },
+  {
+   "id": 17,
+   "headline": "Arriva joins Enel X virtual power plant",
+   "bullets": [
+    "Arriva enrols nine electric bus depots in Enel X's virtual power plant.",
+    "Shows fleet charging sold as flexibility, not only homes."
+   ],
+   "why": "Enel X is a flexibility rival, and it is winning large charging sites.",
+   "use": "Add Enel X to your competitor map; expect a question on it.",
+   "use_link": {
+    "kind": "linkedin",
+    "id": 0,
+    "query": "Enel X"
+   },
+   "country": "United Kingdom",
+   "wiki": "Charging station",
+   "paywall": false,
+   "img": "img/2026-12-01-2.jpg",
+   "credit": "Photo: Wikipedia"
+  },
+  {
+   "id": 62,
+   "headline": "GB energy bill: new pricing powers",
+   "bullets": [
+    "Reformed National Pricing gives powers to rewrite the market rulebook.",
+    "The bill also creates two new licensable activities."
+   ],
+   "why": "New licences and pricing rules could change how flexibility earns money in GB, Axle's home market.",
+   "use": "Read the CMS summary and prepare a view on the new licensable activities.",
+   "use_link": {
+    "kind": "article",
+    "id": 62,
+    "query": ""
+   },
+   "country": "United Kingdom",
+   "wiki": "Transmission tower",
+   "paywall": false,
+   "img": "img/2026-12-01-3.jpg",
+   "credit": "Photo: Wikipedia"
+  },
+  {
+   "id": 1,
+   "headline": "Germany keeps rooftop solar tariffs, adds limits",
+   "bullets": [
+    "Fixed feed-in tariffs stay for rooftop solar up to 20 kW for five years.",
+    "New grid connection limits are planned for renewable projects."
+   ],
+   "why": "Rooftop solar rules shape home battery and charger economics in a likely early Axle market.",
+   "use": "Cite this in interviews as proof Germany's home energy rules are moving.",
+   "use_link": {
+    "kind": "article",
+    "id": 1,
+    "query": ""
+   },
+   "country": "Germany",
+   "wiki": "Photovoltaic system",
+   "paywall": false,
+   "img": "img/2026-12-01-4.jpg",
+   "credit": ""
+  },
+  {
+   "id": 116,
+   "headline": "Reonic raises 40 million euros",
+   "bullets": [
+    "Reonic raised a €40m Series B.",
+    "It uses AI to speed up green energy rollout."
+   ],
+   "why": "Funding for home energy installer software shows investor appetite near Axle's customers.",
+   "use": "Add Reonic to your watch list; it may be a partner or rival.",
+   "use_link": {
+    "kind": "article",
+    "id": 116,
+    "query": ""
+   },
+   "country": "Germany",
+   "wiki": "Heat pump",
+   "paywall": false,
+   "img": "img/2026-12-01-5.jpg",
+   "credit": ""
+  }
+ ],
+ "sections": []
+}
