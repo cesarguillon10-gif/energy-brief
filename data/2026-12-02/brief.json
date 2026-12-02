@@ -1,0 +1,134 @@
+{
+ "takeaways": [
+  {
+   "emoji": "",
+   "text": "Australia's cheapest peak fix may be home batteries and EVs, a strong market for Axle.",
+   "id": 32
+  },
+  {
+   "emoji": "",
+   "text": "Battery gaps in Victoria and NSW are earlier, so flexibility demand there is rising.",
+   "id": 21
+  },
+  {
+   "emoji": "",
+   "text": "EU rules give battery owners health data rights, which matters for device partnerships.",
+   "id": 35
+  }
+ ],
+ "top3": [
+  {
+   "id": 32,
+   "headline": "Home batteries and EVs: Australia's cheapest peak fix",
+   "bullets": [
+    "Demand-side resources could offer 8,500 GWh of annual energy potential by 2035.",
+    "Report says costs are very low, from home batteries to insulation."
+   ],
+   "why": "Strong evidence that Australia values home flexibility, making it a likely Axle target market.",
+   "use": "Cite this report in interviews as proof Australia is a top candidate market.",
+   "use_link": {
+    "kind": "article",
+    "id": 32,
+    "query": ""
+   },
+   "country": "Australia",
+   "wiki": "Battery storage power station",
+   "paywall": false,
+   "img": "img/2026-12-02-1.jpg",
+   "credit": ""
+  },
+  {
+   "id": 21,
+   "headline": "AEMO pulls forward reliability gaps to 2029",
+   "bullets": [
+    "AEMO says 10.4GWh of batteries would close the Snowy 2.0 gaps.",
+    "Gaps in NSW and Victoria now start winter 2029, a year earlier."
+   ],
+   "why": "Supply gaps create demand for flexibility, which raises the value of aggregated home devices.",
+   "use": "Read AEMO's reliability outlook summary so you can discuss Australian market need.",
+   "use_link": {
+    "kind": "article",
+    "id": 21,
+    "query": ""
+   },
+   "country": "Australia",
+   "wiki": "Pumped-storage hydroelectricity",
+   "paywall": false,
+   "img": "img/2026-12-02-2.jpg",
+   "credit": "Photo: Wikipedia"
+  },
+  {
+   "id": 35,
+   "headline": "EU Batteries Regulation opens battery health data",
+   "bullets": [
+    "Article 14 gives owners and their agents the right to read state-of-health data.",
+    "Battery health data becomes a contract term for storage deals."
+   ],
+   "why": "Access to battery data helps software firms like Axle control devices and model asset value.",
+   "use": "Mention Article 14 when discussing device data access in European entry plans.",
+   "use_link": {
+    "kind": "article",
+    "id": 35,
+    "query": ""
+   },
+   "country": "European Union",
+   "wiki": "Battery storage power station",
+   "paywall": false,
+   "img": "img/2026-12-02-3.jpg",
+   "credit": "Photo: Wikipedia"
+  }
+ ],
+ "moves": [
+  {
+   "text": "Read the AEMO reliability outlook summary; note how home batteries could fill the 2029 gaps.",
+   "link": {
+    "kind": "google",
+    "id": 0,
+    "query": "AEMO 2026 Electricity Statement of Opportunities reliability gap summary Snowy 2.0"
+   }
+  },
+  {
+   "text": "Follow Axle Energy on LinkedIn and note any Australia or Europe hiring or partner posts.",
+   "link": {
+    "kind": "linkedin",
+    "id": 0,
+    "query": "Axle Energy"
+   }
+  },
+  {
+   "text": "Read the Wikipedia page on virtual power plants to learn the Australian VPP concept.",
+   "link": {
+    "kind": "wikipedia",
+    "id": 0,
+    "query": "Virtual power plant"
+   }
+  }
+ ],
+ "learn": {
+  "title": "Australia's VPPs and AEMO",
+  "bullets": [
+   "A virtual power plant (VPP) links many home batteries and devices to act as one resource.",
+   "AEMO (Australian Energy Market Operator) runs the main grid and wholesale market.",
+   "VPPs earn from wholesale prices and from frequency services that AEMO buys."
+  ],
+  "so_what": "Australia is a leading home flexibility market, so you can discuss it as a possible Axle entry.",
+  "topic": "Australia's VPPs and AEMO",
+  "wiki": "Virtual power plant",
+  "link": {
+   "kind": "wikipedia",
+   "id": 0,
+   "query": "Virtual power plant"
+  },
+  "img": "img/2026-12-02-4.jpg",
+  "credit": "Photo: Wikipedia"
+ },
+ "interview": {
+  "question": "Which new country should Axle enter first, and why?",
+  "answer": [
+   "I would score markets on rules, device base and revenue; Australia scores well.",
+   "From NESO, I know that market access and rules decide revenue speed.",
+   "From Cornwall Insight, I would model revenue per device before choosing."
+  ]
+ },
+ "sections": []
+}
