@@ -1,0 +1,134 @@
+{
+ "takeaways": [
+  {
+   "emoji": "",
+   "text": "Ontario is launching a multi-utility flexibility market, so Canada joins Axle's possible country list.",
+   "id": 11
+  },
+  {
+   "emoji": "",
+   "text": "Arriva and Enel X sell 12MW of GB demand response, so aggregator competition is growing.",
+   "id": 1
+  },
+  {
+   "emoji": "",
+   "text": "Australian VPPs just ran 7,000 home batteries at peak, which shows what a mature market looks like.",
+   "id": 83
+  }
+ ],
+ "top3": [
+  {
+   "id": 11,
+   "headline": "Ontario launches multi-utility flexibility market",
+   "bullets": [
+    "Described as Canada's first multi-utility flexibility market.",
+    "It taps the province's growing distributed energy portfolio."
+   ],
+   "why": "A new local flexibility market opens a possible entry country for home-device aggregators like Axle.",
+   "use": "Add Ontario to your country shortlist and prepare two reasons for or against entry.",
+   "use_link": {
+    "kind": "article",
+    "id": 11,
+    "query": ""
+   },
+   "country": "Canada",
+   "wiki": "Transmission tower",
+   "paywall": false,
+   "img": "img/2026-12-03-1.jpg",
+   "credit": ""
+  },
+  {
+   "id": 1,
+   "headline": "Arriva and Enel X build bus depot VPP",
+   "bullets": [
+    "Nine Arriva electric bus depots join Enel X's virtual power plant.",
+    "They supply 12MW of demand response to the British grid."
+   ],
+   "why": "Enel X is a flexibility rival in GB, and it is winning large charging sites.",
+   "use": "Add Enel X to your competitor map; expect an interview question on it.",
+   "use_link": {
+    "kind": "linkedin",
+    "id": 0,
+    "query": "Enel X"
+   },
+   "country": "United Kingdom",
+   "wiki": "Electric bus",
+   "paywall": false,
+   "img": "img/2026-12-03-2.jpg",
+   "credit": ""
+  },
+  {
+   "id": 83,
+   "headline": "7,000 home batteries meet heatwave peak",
+   "bullets": [
+    "More than 7,000 home batteries were orchestrated during a heatwave peak.",
+    "Reported as the biggest VPP (virtual power plant) deployment to date."
+   ],
+   "why": "It proves home-battery fleets can deliver at scale, which is Axle's core model.",
+   "use": "Cite this in interviews as proof that home flexibility works at scale.",
+   "use_link": {
+    "kind": "article",
+    "id": 83,
+    "query": ""
+   },
+   "country": "Australia",
+   "wiki": "Battery storage power station",
+   "paywall": false,
+   "img": "img/2026-12-03-3.jpg",
+   "credit": ""
+  }
+ ],
+ "moves": [
+  {
+   "text": "Read the Ontario flexibility market story and note three questions on how a startup could join.",
+   "link": {
+    "kind": "article",
+    "id": 11,
+    "query": ""
+   }
+  },
+  {
+   "text": "Follow Enel X on LinkedIn and note how it pitches fleet flexibility.",
+   "link": {
+    "kind": "linkedin",
+    "id": 0,
+    "query": "Enel X"
+   }
+  },
+  {
+   "text": "Skim Axle Energy's LinkedIn page and draft a comment on home flexibility at scale.",
+   "link": {
+    "kind": "linkedin",
+    "id": 0,
+    "query": "Axle Energy"
+   }
+  }
+ ],
+ "learn": {
+  "title": "Business models of Kraken, Tibber, Sympower, Enode",
+  "bullets": [
+   "Kraken sells software to utilities and runs supply; it earns licence fees.",
+   "Tibber is a supplier with smart tariffs; it earns supply margin and flexibility income.",
+   "Sympower aggregates industrial demand response; Enode sells device APIs (application programming interfaces) to energy firms."
+  ],
+  "so_what": "You can place Axle among its rivals and partners and explain its edge in an interview.",
+  "topic": "Competitor business models",
+  "wiki": "Smart meter",
+  "link": {
+   "kind": "wikipedia",
+   "id": 0,
+   "query": "Demand response"
+  },
+  "img": "img/2026-12-03-4.jpg",
+  "credit": "Photo: Wikipedia"
+ },
+ "interview": {
+  "question": "Which new country would Axle enter next, and why?",
+  "answer": [
+   "Pick markets with open flexibility revenue and many smart devices, such as Germany.",
+   "From NESO, I know market access rules decide how fast revenue starts.",
+   "From Cornwall Insight, I would model revenue per device before committing."
+  ]
+ },
+ "sections": []
+}
