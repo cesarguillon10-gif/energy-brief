@@ -1,0 +1,154 @@
+{
+ "takeaways": [
+  {
+   "emoji": "",
+   "text": "Enphase and Vistra launch a Texas home battery VPP, so US rivals are bundling hardware with flexibility.",
+   "id": 2
+  },
+  {
+   "emoji": "",
+   "text": "NESO's CEO resigned, so expect leadership change and scrutiny of GB system operation rules.",
+   "id": 12
+  },
+  {
+   "emoji": "",
+   "text": "Utilities now pay EV drivers for managed charging, so supplier-led schemes are Axle's route in.",
+   "id": 65
+  }
+ ],
+ "top3": [
+  {
+   "id": 2,
+   "headline": "Enphase and Vistra launch Texas home battery VPP",
+   "bullets": [
+    "Homeowners get $2,100 in bill credits over five years.",
+    "Prepaid lease option lets customers own the battery later."
+   ],
+   "why": "A device maker and a retailer are bundling batteries with flexibility income, a model Axle may face.",
+   "use": "Add Enphase to your competitor and partner map; expect a question on device-maker VPPs.",
+   "use_link": {
+    "kind": "article",
+    "id": 2,
+    "query": ""
+   },
+   "country": "United States",
+   "wiki": "Battery storage power station",
+   "paywall": false,
+   "img": "img/2026-12-04-1.jpg",
+   "credit": ""
+  },
+  {
+   "id": 12,
+   "headline": "NESO chief executive resigns with immediate effect",
+   "bullets": [
+    "Fintan Slye resigned; Kayte O'Neill is interim chief executive.",
+    "The board has begun searching for a permanent replacement."
+   ],
+   "why": "NESO sets GB flexibility and market access rules, so leadership change may shift reform pace.",
+   "use": "Share a measured view on NESO's flexibility reform priorities, drawing on your time there.",
+   "use_link": {
+    "kind": "article",
+    "id": 12,
+    "query": ""
+   },
+   "country": "United Kingdom",
+   "wiki": "Control room",
+   "paywall": false,
+   "img": "img/2026-12-04-2.jpg",
+   "credit": ""
+  },
+  {
+   "id": 65,
+   "headline": "Baltimore utility pays GM EV drivers to shift charging",
+   "bullets": [
+    "Drivers can earn up to $120 a year in bill credits.",
+    "BGE schedules home charging for GM EV owners."
+   ],
+   "why": "Utilities partnering with carmakers on smart charging shows how EV flexibility reaches customers without third parties.",
+   "use": "Cite this in interviews as proof utilities now pay for managed EV charging.",
+   "use_link": {
+    "kind": "article",
+    "id": 65,
+    "query": ""
+   },
+   "country": "United States",
+   "wiki": "Charging station",
+   "paywall": false,
+   "img": "img/2026-12-04-3.jpg",
+   "credit": ""
+  },
+  {
+   "id": 19,
+   "headline": "China sets national rules for virtual power plants",
+   "bullets": [
+    "National guidelines cover VPP participation in electricity markets.",
+    "Trina's 200MW Jiangsu VPP reports 20% higher revenue."
+   ],
+   "why": "China's rules show VPPs becoming a market category, and a source of device competition.",
+   "use": "Read the guidelines summary and note how VPPs get paid in China.",
+   "use_link": {
+    "kind": "article",
+    "id": 19,
+    "query": ""
+   },
+   "country": "China",
+   "wiki": "Smart meter",
+   "paywall": false,
+   "img": "img/2026-12-04-4.jpg",
+   "credit": "Photo: Wikipedia"
+  }
+ ],
+ "moves": [
+  {
+   "text": "Write a short LinkedIn comment on the Enphase and Vistra VPP, adding your view on how supplier-led models compare with GB.",
+   "link": {
+    "kind": "article",
+    "id": 2,
+    "query": ""
+   }
+  },
+  {
+   "text": "Follow Axle Energy on LinkedIn and note their latest announcements for interview talking points.",
+   "link": {
+    "kind": "linkedin",
+    "id": 0,
+    "query": "Axle Energy"
+   }
+  },
+  {
+   "text": "Skim a 5-minute summary of the EU demand-response network code; Axle will need it for any EU entry.",
+   "link": {
+    "kind": "google",
+    "id": 0,
+    "query": "EU network code on demand response explained summary"
+   }
+  }
+ ],
+ "learn": {
+  "title": "EU dynamic tariff rules",
+  "bullets": [
+   "EU law requires large suppliers to offer dynamic price contracts that follow wholesale prices.",
+   "Smart meters are needed so customers can be billed by time period.",
+   "Dynamic prices reward shifting charging and heating, which is what Axle's software automates."
+  ],
+  "so_what": "Dynamic tariffs are the easiest way for Axle to earn per device in a new EU country.",
+  "topic": "EU dynamic tariffs",
+  "wiki": "Smart meter",
+  "link": {
+   "kind": "wikipedia",
+   "id": 0,
+   "query": "Dynamic pricing"
+  },
+  "img": "img/2026-12-04-5.jpg",
+  "credit": "Photo: Wikipedia"
+ },
+ "interview": {
+  "question": "Which country should Axle enter next, and why?",
+  "answer": [
+   "I would score markets on device base, price spreads and market access.",
+   "From Cornwall Insight work, I know route-to-market rules decide revenue per device.",
+   "I would start with a supplier partner and a small pilot."
+  ]
+ },
+ "sections": []
+}
