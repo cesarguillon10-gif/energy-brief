@@ -1,0 +1,134 @@
+{
+ "takeaways": [
+  {
+   "emoji": "",
+   "text": "Germany's price spikes favour batteries, so home flexibility faces more price competition there.",
+   "id": 6
+  },
+  {
+   "emoji": "",
+   "text": "France may end old solar contracts, so French homes could shift toward flexibility income.",
+   "id": 1
+  },
+  {
+   "emoji": "",
+   "text": "GB approved 16 long-duration storage projects; you can cite this as GB flexibility context.",
+   "id": 84
+  }
+ ],
+ "top3": [
+  {
+   "id": 6,
+   "headline": "Batteries could cap German price spikes",
+   "bullets": [
+    "Fraunhofer ISE: 2 GW of four-hour batteries could have cut the peak.",
+    "Record day-ahead price would have fallen to €660/MWh."
+   ],
+   "why": "Grid batteries compete with home devices for the same German price spikes.",
+   "use": "Cite this in interviews when explaining why Germany needs a clear device-level revenue case.",
+   "use_link": {
+    "kind": "article",
+    "id": 6,
+    "query": ""
+   },
+   "country": "Germany",
+   "wiki": "Battery storage power station",
+   "paywall": false,
+   "img": "img/2026-12-05-1.jpg",
+   "credit": ""
+  },
+  {
+   "id": 1,
+   "headline": "France plans to end old solar contracts",
+   "bullets": [
+    "Plan covers 3.7 GW of 20-year feed-in tariff contracts.",
+    "Up to 225,000 PV systems affected, including homes."
+   ],
+   "why": "Residential solar owners in France may seek new income, which could help battery and flexibility offers.",
+   "use": "Note this as a French market risk and opportunity before any country-selection question.",
+   "use_link": {
+    "kind": "article",
+    "id": 1,
+    "query": ""
+   },
+   "country": "France",
+   "wiki": "Solar panel",
+   "paywall": false,
+   "img": "img/2026-12-05-2.jpg",
+   "credit": ""
+  },
+  {
+   "id": 84,
+   "headline": "GB backs 16 long-duration storage projects",
+   "bullets": [
+    "7.6 GW approved, including first new pumped hydro since 1984.",
+    "Projects could cut system costs by £10bn by 2050."
+   ],
+   "why": "More large storage changes GB flexibility prices that Axle's devices compete in.",
+   "use": "Compare this to your NESO view and prepare a short opinion on it.",
+   "use_link": {
+    "kind": "article",
+    "id": 84,
+    "query": ""
+   },
+   "country": "United Kingdom",
+   "wiki": "Pumped-storage hydroelectricity",
+   "paywall": false,
+   "img": "img/2026-12-05-3.jpg",
+   "credit": ""
+  }
+ ],
+ "moves": [
+  {
+   "text": "Read a 5-minute summary of France's NEBEF demand-response scheme; France is a possible Axle market.",
+   "link": {
+    "kind": "google",
+    "id": 0,
+    "query": "France NEBEF demand response scheme explained"
+   }
+  },
+  {
+   "text": "Post a short LinkedIn comment on the GB storage approvals, adding your NESO view on flexibility.",
+   "link": {
+    "kind": "article",
+    "id": 84,
+    "query": ""
+   }
+  },
+  {
+   "text": "Follow Axle Energy on LinkedIn and note their latest market announcements for interview prep.",
+   "link": {
+    "kind": "linkedin",
+    "id": 0,
+    "query": "Axle Energy"
+   }
+  }
+ ],
+ "learn": {
+  "title": "France's NEBEF demand-response scheme",
+  "bullets": [
+   "NEBEF (Notification d'Échange de Blocs d'Effacement) lets demand cuts be sold on wholesale markets.",
+   "Aggregators sell the reduction; they usually pay the supplier for the energy not used.",
+   "RTE, the French grid operator, checks and settles the volumes reduced."
+  ],
+  "so_what": "It shows how a French entry could earn revenue, and what supplier deals it would need.",
+  "topic": "France NEBEF",
+  "wiki": "Demand response",
+  "link": {
+   "kind": "wikipedia",
+   "id": 0,
+   "query": "Demand response"
+  },
+  "img": "img/2026-12-05-4.jpg",
+  "credit": "Photo: Wikipedia"
+ },
+ "interview": {
+  "question": "How would you judge whether France is a good first market for Axle?",
+  "answer": [
+   "Check market access: who can sell flexibility, and the supplier payment rules.",
+   "Model revenue per device against rival batteries, as I did at Cornwall Insight.",
+   "Check partners and policy risk, using my DESNZ and Ofgem experience."
+  ]
+ },
+ "sections": []
+}
