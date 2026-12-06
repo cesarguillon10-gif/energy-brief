@@ -1,0 +1,134 @@
+{
+ "interview": {
+  "question": "How would you decide which country Axle enters after GB?",
+  "answer": [
+   "Score markets on access rules, revenue per device, and device base, as I did at Cornwall Insight.",
+   "Check how open balancing markets are to small aggregators, drawing on my NESO and Ofgem work.",
+   "Pick a partner-led pilot first, such as a supplier, to test revenue before scaling."
+  ]
+ },
+ "learn": {
+  "title": "Nordic reserve markets in brief",
+  "bullets": [
+   "The Nordics share reserve markets across Norway, Sweden, Finland and Denmark, run by the grid operators.",
+   "Products include FCR (frequency containment reserve) and aFRR (automatic frequency restoration reserve), with growing access for small assets.",
+   "Hydro sets a low price base, so batteries and home devices must compete hard."
+  ],
+  "so_what": "It shows how a mature market can still be a hard one for home flexibility revenue.",
+  "topic": "Nordic reserve markets",
+  "wiki": "Hydroelectricity",
+  "link": {
+   "kind": "wikipedia",
+   "id": 0,
+   "query": "Nord Pool"
+  },
+  "img": "img/2026-12-06-4.jpg",
+  "credit": "Photo: Wikipedia"
+ },
+ "moves": [
+  {
+   "text": "Read the Enflexa launch piece and note how it sells BESS market access; compare with Axle's offer.",
+   "link": {
+    "kind": "article",
+    "id": 15,
+    "query": ""
+   }
+  },
+  {
+   "text": "Comment on the Australia rooftop export limit change on LinkedIn, adding your GB view on flexibility and export rules.",
+   "link": {
+    "kind": "article",
+    "id": 13,
+    "query": ""
+   }
+  },
+  {
+   "text": "Follow Axle Energy on LinkedIn and read its latest posts to prepare interview talking points.",
+   "link": {
+    "kind": "linkedin",
+    "id": 0,
+    "query": "Axle Energy"
+   }
+  }
+ ],
+ "takeaways": [
+  {
+   "emoji": "",
+   "text": "Australia is easing rooftop solar export limits, so home batteries and flexible devices gain value there.",
+   "id": 13
+  },
+  {
+   "emoji": "",
+   "text": "France is adding 500 MW of batteries, so home flexibility will face utility-scale competition.",
+   "id": 2
+  },
+  {
+   "emoji": "",
+   "text": "Software that forecasts prices and optimises batteries is spreading, so Axle's rivals are multiplying.",
+   "id": 15
+  }
+ ],
+ "top3": [
+  {
+   "bullets": [
+    "Export limits eased for large rooftop PV in Australia's biggest isolated grid.",
+    "Batteries are flattening the solar duck curve and shifting supply to the evening peak."
+   ],
+   "country": "Australia",
+   "headline": "Australia eases rooftop solar export limits",
+   "id": 13,
+   "use": "Cite this in interviews as proof that export rules shape home battery value.",
+   "use_link": {
+    "kind": "article",
+    "id": 13,
+    "query": ""
+   },
+   "why": "Looser export rules raise the value of home batteries and controllable devices in a likely Axle market.",
+   "wiki": "Photovoltaic system",
+   "paywall": false,
+   "img": "img/2026-12-06-1.jpg",
+   "credit": ""
+  },
+  {
+   "bullets": [
+    "BW ESS and Wattmen will develop 500 MW of battery storage in France.",
+    "Large batteries will compete with home devices for flexibility revenue."
+   ],
+   "country": "France",
+   "headline": "BW ESS and Wattmen plan French batteries",
+   "id": 2,
+   "use": "Mention this when you discuss how French flexibility markets compete with utility-scale storage.",
+   "use_link": {
+    "kind": "article",
+    "id": 2,
+    "query": ""
+   },
+   "why": "Big batteries in France raise competition for the flexibility revenues Axle would target.",
+   "wiki": "Battery storage power station",
+   "paywall": false,
+   "img": "img/2026-12-06-2.jpg",
+   "credit": "Photo: Wikipedia"
+  },
+  {
+   "bullets": [
+    "New Greening launched Enflexa for price forecasting and BESS optimisation.",
+    "It works for standalone and hybrid BESS and is sold as a service."
+   ],
+   "country": "Global",
+   "headline": "New Greening launches Enflexa optimisation platform",
+   "id": 15,
+   "use": "Add New Greening to your competitor map; expect a question on optimisers.",
+   "use_link": {
+    "kind": "article",
+    "id": 15,
+    "query": ""
+   },
+   "why": "A new market-access and optimisation tool shows rivals targeting the same flexibility revenues as Axle.",
+   "wiki": "Battery storage power station",
+   "paywall": false,
+   "img": "img/2026-12-06-3.jpg",
+   "credit": ""
+  }
+ ],
+ "sections": []
+}
