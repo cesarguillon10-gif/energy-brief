@@ -1,0 +1,154 @@
+{
+ "interview": {
+  "question": "How would you pick Axle's first expansion market outside GB?",
+  "answer": [
+   "Score markets on market access, device base, and revenue per device, like my Cornwall Insight work.",
+   "Check rules for aggregators: who can sell flexibility, and what the grid operator needs.",
+   "Use NESO and Ofgem experience to spot rule risk early, then pilot with a local supplier."
+  ]
+ },
+ "learn": {
+  "title": "Unit economics for flexibility startups",
+  "bullets": [
+   "Unit economics means profit per device, after costs to win, run and support it.",
+   "Revenue comes from several markets stacked. Costs include hardware links, support and customer churn.",
+   "Key test: does payback on acquiring a device beat the device's useful life?"
+  ],
+  "so_what": "You will model revenue per device in new countries, so clear unit economics will make your case credible.",
+  "topic": "Unit economics",
+  "wiki": "Unit economics",
+  "link": {
+   "kind": "wikipedia",
+   "id": 0,
+   "query": "Unit economics"
+  },
+  "img": "img/2026-12-07-5.jpg",
+  "credit": "Photo: Wikipedia"
+ },
+ "moves": [
+  {
+   "text": "Read the AEMO draft demand-side statement summary; note how it treats home batteries and EVs.",
+   "link": {
+    "kind": "article",
+    "id": 118,
+    "query": ""
+   }
+  },
+  {
+   "text": "Post on LinkedIn: your NESO view on why the supply alerts raise the value of home flexibility.",
+   "link": {
+    "kind": "article",
+    "id": 4,
+    "query": ""
+   }
+  },
+  {
+   "text": "Follow Axle Energy on LinkedIn and note their latest market or partner news for interview talk.",
+   "link": {
+    "kind": "linkedin",
+    "id": 0,
+    "query": "Axle Energy"
+   }
+  }
+ ],
+ "takeaways": [
+  {
+   "emoji": "",
+   "text": "NESO issued a fifth supply alert in two weeks, so flexible demand looks more valuable.",
+   "id": 4
+  },
+  {
+   "emoji": "",
+   "text": "Ofgem approved 7.6GW of long-duration storage, which adds competition for flexibility revenues in GB.",
+   "id": 18
+  },
+  {
+   "emoji": "",
+   "text": "Australia's home battery subsidy and AEMO demand planning show a home flexibility market maturing.",
+   "id": 118
+  }
+ ],
+ "top3": [
+  {
+   "id": 4,
+   "headline": "NESO issues fifth supply alert",
+   "bullets": [
+    "Fifth power supply alert in two weeks across Great Britain.",
+    "Comes after the abrupt exit of NESO's CEO."
+   ],
+   "why": "Tight margins raise the value of home devices that can shift demand quickly.",
+   "use": "Cite this in interviews as proof GB needs more flexible demand.",
+   "use_link": {
+    "kind": "article",
+    "id": 4,
+    "query": ""
+   },
+   "country": "United Kingdom",
+   "wiki": "Transmission tower",
+   "paywall": false,
+   "img": "img/2026-12-07-1.jpg",
+   "credit": ""
+  },
+  {
+   "id": 18,
+   "headline": "Ofgem approves 7.6GW long-duration storage",
+   "bullets": [
+    "Ofgem approved 16 long-duration storage projects totalling 7.6GW.",
+    "Government says it could cut system costs by £10bn by 2050."
+   ],
+   "why": "Big storage competes with home flexibility for revenue and shapes future GB market rules.",
+   "use": "Compare this storage cap-and-floor scheme with home flexibility revenues in your interview answers.",
+   "use_link": {
+    "kind": "article",
+    "id": 18,
+    "query": ""
+   },
+   "country": "United Kingdom",
+   "wiki": "Pumped-storage hydroelectricity",
+   "paywall": true,
+   "img": "img/2026-12-07-2.jpg",
+   "credit": "Photo: Wikipedia"
+  },
+  {
+   "id": 118,
+   "headline": "AEMO turns to demand and electrification",
+   "bullets": [
+    "AEMO's draft demand-side statement looks at consumer electrification.",
+    "Home battery and EV boom is forcing AEMO to rethink planning."
+   ],
+   "why": "Australia is a mature home battery market and a possible Axle expansion benchmark.",
+   "use": "Read this to learn how a grid operator plans around home devices.",
+   "use_link": {
+    "kind": "article",
+    "id": 118,
+    "query": ""
+   },
+   "country": "Australia",
+   "wiki": "Battery storage power station",
+   "paywall": false,
+   "img": "img/2026-12-07-3.jpg",
+   "credit": ""
+  },
+  {
+   "id": 21,
+   "headline": "Australia home battery rebate cut warning",
+   "bullets": [
+    "A 25% rebate cut could cut uptake by 123,000 homes over 10 years.",
+    "Modelling says deep cuts could affect 430,000 households."
+   ],
+   "why": "Subsidy risk can change device numbers and so revenue forecasts in a new market.",
+   "use": "Note this as a policy risk example for market-entry modelling.",
+   "use_link": {
+    "kind": "article",
+    "id": 21,
+    "query": ""
+   },
+   "country": "Australia",
+   "wiki": "Home energy storage",
+   "paywall": false,
+   "img": "img/2026-12-07-4.jpg",
+   "credit": ""
+  }
+ ],
+ "sections": []
+}
