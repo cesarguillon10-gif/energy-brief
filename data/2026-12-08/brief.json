@@ -1,0 +1,134 @@
+{
+ "takeaways": [
+  {
+   "emoji": "",
+   "text": "Tuya links home batteries to a French flexibility platform, so competition in France is growing.",
+   "id": 23
+  },
+  {
+   "emoji": "",
+   "text": "Ofgem funded 16 long-duration storage projects, so grid-scale storage will compete with home flexibility in GB.",
+   "id": 21
+  },
+  {
+   "emoji": "",
+   "text": "A battery connection fee is delayed to 2028, which helps storage and flexibility economics in GB.",
+   "id": 90
+  }
+ ],
+ "top3": [
+  {
+   "id": 23,
+   "headline": "Tuya connects home batteries to French flexibility",
+   "bullets": [
+    "Tuya Smart, Conow and Survoltage partner in France.",
+    "Links residential storage to energy flexibility services."
+   ],
+   "why": "A device platform is going straight to flexibility markets in France, a likely Axle target.",
+   "use": "Add Tuya, Conow and Survoltage to your competitor map for France.",
+   "use_link": {
+    "kind": "article",
+    "id": 23,
+    "query": ""
+   },
+   "country": "France",
+   "wiki": "Home energy storage",
+   "paywall": false,
+   "img": "img/2026-12-08-1.jpg",
+   "credit": "Photo: Wikipedia"
+  },
+  {
+   "id": 21,
+   "headline": "Ofgem confirms 16 long-duration storage projects",
+   "bullets": [
+    "Final Decision gives 16 projects cap-and-floor support.",
+    "Projects add up to 137GWh of new capacity."
+   ],
+   "why": "Large storage will shape GB flexibility prices that home devices compete against.",
+   "use": "Cite this in interviews to show you track GB flexibility supply.",
+   "use_link": {
+    "kind": "article",
+    "id": 21,
+    "query": ""
+   },
+   "country": "United Kingdom",
+   "wiki": "Pumped-storage hydroelectricity",
+   "paywall": false,
+   "img": "img/2026-12-08-2.jpg",
+   "credit": "Photo: Wikipedia"
+  },
+  {
+   "id": 90,
+   "headline": "Battery connection fee delayed to 2028",
+   "bullets": [
+    "Fee for surplus batteries is unlikely before 2028.",
+    "Reported by Utility Week."
+   ],
+   "why": "Lower grid costs for batteries help the revenue case for home storage in GB.",
+   "use": "Mention this when asked about GB revenue risks for batteries.",
+   "use_link": {
+    "kind": "article",
+    "id": 90,
+    "query": ""
+   },
+   "country": "United Kingdom",
+   "wiki": "Battery storage power station",
+   "paywall": true,
+   "img": "img/2026-12-08-3.jpg",
+   "credit": "Photo: Wikipedia"
+  }
+ ],
+ "moves": [
+  {
+   "text": "Read the Tuya France partnership story and note how Conow and Survoltage fit.",
+   "link": {
+    "kind": "article",
+    "id": 23,
+    "query": ""
+   }
+  },
+  {
+   "text": "Follow Axle Energy on LinkedIn and comment on the GB storage decision with your Ofgem view.",
+   "link": {
+    "kind": "linkedin",
+    "id": 0,
+    "query": "Axle Energy"
+   }
+  },
+  {
+   "text": "Skim a 5-minute summary of the EU demand-response network code; it shapes market access.",
+   "link": {
+    "kind": "google",
+    "id": 0,
+    "query": "EU network code demand response explained summary"
+   }
+  }
+ ],
+ "learn": {
+  "title": "The EU demand-response network code",
+  "bullets": [
+   "It sets common EU rules for how demand-side flexibility joins markets.",
+   "It aims to let aggregators and small devices take part fairly.",
+   "Countries then apply it in different ways, so local rules still matter."
+  ],
+  "so_what": "It helps you compare market access across EU countries when ranking where Axle should expand.",
+  "topic": "EU demand-response network code",
+  "wiki": "Demand response",
+  "link": {
+   "kind": "wikipedia",
+   "id": 0,
+   "query": "Demand response"
+  },
+  "img": "img/2026-12-08-4.jpg",
+  "credit": "Photo: Wikipedia"
+ },
+ "interview": {
+  "question": "Which European country should Axle enter first, and why?",
+  "answer": [
+   "I would shortlist France; partners like Tuya show devices are linking to flexibility.",
+   "I would check market access, device mix and supplier partners first.",
+   "From NESO and Ofgem, I know rule details decide revenue per device."
+  ]
+ },
+ "sections": []
+}
