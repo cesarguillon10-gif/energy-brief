@@ -1,0 +1,154 @@
+{
+ "interview": {
+  "question": "Which market would you enter first for Axle, and why?",
+  "answer": [
+   "Pick GB-like rules first: Germany or Netherlands, where flexibility markets and home batteries already exist.",
+   "Score each market on market access, device base and revenue per device.",
+   "Use my NESO and Ofgem work to read rules fast and find partners."
+  ]
+ },
+ "learn": {
+  "title": "Partnering with suppliers vs selling direct",
+  "bullets": [
+   "Direct sale: you win the customer, but you pay high cost to find each one.",
+   "Supplier partner: they bring thousands of homes, but they keep part of the revenue.",
+   "TXU and Enphase show a supplier selling a home battery plan with a VPP built in."
+  ],
+  "so_what": "In a new country Axle must choose between supplier deals and direct sales, and Paul can explain the trade-off.",
+  "topic": "Partnering vs selling direct",
+  "wiki": "Home energy storage",
+  "link": {
+   "kind": "article",
+   "id": 41,
+   "query": ""
+  },
+  "img": "img/2026-12-09-5.jpg",
+  "credit": "Photo: Wikipedia"
+ },
+ "moves": [
+  {
+   "text": "Read the TXU and Enphase story; note how a supplier packages a battery VPP for customers.",
+   "link": {
+    "kind": "article",
+    "id": 41,
+    "query": ""
+   }
+  },
+  {
+   "text": "Follow Octopus Energy on LinkedIn; Kraken is Axle's main benchmark for supplier-led flexibility.",
+   "link": {
+    "kind": "linkedin",
+    "id": 0,
+    "query": "Octopus Energy"
+   }
+  },
+  {
+   "text": "Skim the Cornwall Insight flexibility barriers piece; reuse its points in your next LinkedIn comment.",
+   "link": {
+    "kind": "article",
+    "id": 37,
+    "query": ""
+   }
+  }
+ ],
+ "takeaways": [
+  {
+   "emoji": "",
+   "text": "Suppliers now sell batteries with VPPs built in, so Axle needs supplier partnerships.",
+   "id": 41
+  },
+  {
+   "emoji": "",
+   "text": "Sonnen's German insolvency shows device makers are fragile, so partner choice carries risk.",
+   "id": 76
+  },
+  {
+   "emoji": "",
+   "text": "Utility flexibility software is attracting seed money, so Axle faces new rivals.",
+   "id": 18
+  }
+ ],
+ "top3": [
+  {
+   "id": 41,
+   "headline": "TXU and Enphase launch battery retail plan",
+   "bullets": [
+    "TXU Energy is piloting a battery-based retail plan with Enphase in Texas.",
+    "It could expand to other retail choice states."
+   ],
+   "why": "A supplier and a device maker are bundling VPPs, which is the model Axle partners on.",
+   "use": "Cite this in interviews as an example of supplier-led home battery flexibility.",
+   "use_link": {
+    "kind": "article",
+    "id": 41,
+    "query": ""
+   },
+   "country": "United States",
+   "wiki": "Home energy storage",
+   "paywall": false,
+   "img": "img/2026-12-09-1.jpg",
+   "credit": "Photo: Wikipedia"
+  },
+  {
+   "id": 76,
+   "headline": "Sonnen Germany files for insolvency",
+   "bullets": [
+    "Sonnen GmbH in Germany has filed for insolvency.",
+    "Sonnen's US arm says it is independent and performing well."
+   ],
+   "why": "A major home battery maker failing shows device partner risk in Germany, a likely Axle market.",
+   "use": "Add device-maker financial risk to your partner screening checklist before any interview.",
+   "use_link": {
+    "kind": "article",
+    "id": 76,
+    "query": ""
+   },
+   "country": "Germany",
+   "wiki": "Home energy storage",
+   "paywall": false,
+   "img": "img/2026-12-09-2.jpg",
+   "credit": "Photo: Wikipedia"
+  },
+  {
+   "id": 18,
+   "headline": "Mercury Computing raises $4.5M for utility flexibility",
+   "bullets": [
+    "Mercury Computing raised a $4.5M seed round.",
+    "It runs flexibility programmes for utilities."
+   ],
+   "why": "New startups target the same utility partners Axle wants.",
+   "use": "Add Mercury Computing to your competitor map as a utility-side rival.",
+   "use_link": {
+    "kind": "article",
+    "id": 18,
+    "query": ""
+   },
+   "country": "Global",
+   "wiki": "Smart grid",
+   "paywall": false,
+   "img": "img/2026-12-09-3.jpg",
+   "credit": "Photo: Wikipedia"
+  },
+  {
+   "id": 27,
+   "headline": "Massachusetts VPP adds FranklinWH batteries",
+   "bullets": [
+    "Users can opt out of single events.",
+    "They keep 20% of battery charge as backup."
+   ],
+   "why": "Opt-out and reserve rules show how VPP programmes keep customers happy.",
+   "use": "Use the 20% reserve rule as an example of customer-friendly VPP design.",
+   "use_link": {
+    "kind": "article",
+    "id": 27,
+    "query": ""
+   },
+   "country": "United States",
+   "wiki": "Home energy storage",
+   "paywall": false,
+   "img": "img/2026-12-09-4.jpg",
+   "credit": ""
+  }
+ ],
+ "sections": []
+}
