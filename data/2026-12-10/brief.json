@@ -1,0 +1,154 @@
+{
+ "takeaways": [
+  {
+   "emoji": "",
+   "text": "Beebop raised $20m for home flexibility, so Axle's rivals are getting funded now.",
+   "id": 18
+  },
+  {
+   "emoji": "",
+   "text": "Enphase teams with WeaveGrid, so device makers are choosing software partners for virtual power plants.",
+   "id": 10
+  },
+  {
+   "emoji": "",
+   "text": "Octopus buys into India and Canada opens a flexibility market: new countries are opening up.",
+   "id": 13
+  }
+ ],
+ "top3": [
+  {
+   "id": 18,
+   "headline": "Beebop raises $20m for flexibility platform",
+   "bullets": [
+    "Series A of $20m (€18.4m), led by Left Lane Capital.",
+    "Antwerp-based; expanding across Europe and the US."
+   ],
+   "why": "A direct rival with fresh cash, aiming at the same European and US markets as Axle.",
+   "use": "Add Beebop to your competitor map; expect an interview question on it.",
+   "use_link": {
+    "kind": "article",
+    "id": 18,
+    "query": ""
+   },
+   "country": "Belgium",
+   "wiki": "Battery storage power station",
+   "paywall": false,
+   "img": "img/2026-12-10-1.jpg",
+   "credit": "Photo: Wikipedia"
+  },
+  {
+   "id": 10,
+   "headline": "Enphase and WeaveGrid expand virtual power plant tie-up",
+   "bullets": [
+    "Partnership grows after a virtual power plant programme launched in Maine.",
+    "Links Enphase home devices with WeaveGrid's utility software."
+   ],
+   "why": "Device makers are picking software partners, which changes who Axle must work with.",
+   "use": "Follow Enphase on LinkedIn and note how it picks software partners.",
+   "use_link": {
+    "kind": "linkedin",
+    "id": 0,
+    "query": "Enphase Energy"
+   },
+   "country": "United States",
+   "wiki": "Solar panel",
+   "paywall": false,
+   "img": "img/2026-12-10-2.jpg",
+   "credit": "Photo: Wikipedia"
+  },
+  {
+   "id": 36,
+   "headline": "Canada gets first multi-utility flexibility market",
+   "bullets": [
+    "Described as Canada's first flexibility market across several utilities.",
+    "Shows buyers pooling demand for flexibility from home devices."
+   ],
+   "why": "A new market with multiple utility buyers could be a pilot target for Axle.",
+   "use": "Read this article and add Canada to your long list of countries.",
+   "use_link": {
+    "kind": "article",
+    "id": 36,
+    "query": ""
+   },
+   "country": "Canada",
+   "wiki": "Transmission tower",
+   "paywall": false,
+   "img": "img/2026-12-10-3.jpg",
+   "credit": "Photo: Wikipedia"
+  },
+  {
+   "id": 13,
+   "headline": "Octopus takes majority stake in India's Flock",
+   "bullets": [
+    "Octopus Energy buys a majority share of Flock Energy.",
+    "Octopus pushes its model into India, an emerging market."
+   ],
+   "why": "Octopus and Kraken show how a UK supplier expands abroad, a playbook Axle can learn from.",
+   "use": "Study how Octopus entered India and use it as an example in interviews.",
+   "use_link": {
+    "kind": "article",
+    "id": 13,
+    "query": ""
+   },
+   "country": "India",
+   "wiki": "Smart meter",
+   "paywall": false,
+   "img": "img/2026-12-10-4.jpg",
+   "credit": "Photo: Wikipedia"
+  }
+ ],
+ "moves": [
+  {
+   "text": "Read the Beebop funding story and write down three ways Axle differs from it.",
+   "link": {
+    "kind": "article",
+    "id": 18,
+    "query": ""
+   }
+  },
+  {
+   "text": "Follow Beebop on LinkedIn and note which countries it hires for.",
+   "link": {
+    "kind": "linkedin",
+    "id": 0,
+    "query": "Beebop"
+   }
+  },
+  {
+   "text": "Post a short LinkedIn comment on Octopus in India, using your Ofgem and NESO view on market entry.",
+   "link": {
+    "kind": "article",
+    "id": 13,
+    "query": ""
+   }
+  }
+ ],
+ "learn": {
+  "title": "A market-entry playbook for flexibility startups",
+  "bullets": [
+   "Pick countries by rules, prices, device numbers and grid operator openness, then rank them.",
+   "Start with one partner, such as a supplier or device maker, plus a small pilot.",
+   "Prove revenue per device first, then add markets and more partners."
+  ],
+  "so_what": "You can answer which country Axle should enter next, and defend the ranking.",
+  "topic": "Market-entry playbook",
+  "wiki": "Control room",
+  "link": {
+   "kind": "google",
+   "id": 0,
+   "query": "market entry strategy energy flexibility startup new country"
+  },
+  "img": "img/2026-12-10-5.jpg",
+  "credit": "Photo: Wikipedia"
+ },
+ "interview": {
+  "question": "Which country should Axle enter next, and why?",
+  "answer": [
+   "Rank by market access rules, flexibility revenue, device base and grid operator openness.",
+   "From NESO, I know what a grid operator needs from a new flexibility provider.",
+   "Cornwall Insight work taught me to test revenue and risk before committing."
+  ]
+ },
+ "sections": []
+}
