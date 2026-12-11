@@ -1,0 +1,154 @@
+{
+ "interview": {
+  "question": "Octopus is building a virtual power plant in India. How would you pick Axle's next country?",
+  "answer": [
+   "Score markets on rules, device base, price spreads and partner access.",
+   "At Ofgem and NESO I saw how market rules decide who can earn.",
+   "Start where a supplier partner gives fast access, then test with a small pilot."
+  ]
+ },
+ "learn": {
+  "title": "Why flexibility revenue depends on stacking",
+  "bullets": [
+   "Stacking means earning from several markets with one device, such as energy trading and grid services.",
+   "Co-located and standalone batteries differ in how well they can stack revenue.",
+   "Rules decide which services a home device may join, and at what minimum size."
+  ],
+  "so_what": "You can explain which revenue streams a new country offers and which an Axle device can really reach.",
+  "topic": "Revenue stacking",
+  "wiki": "Battery storage power station",
+  "link": {
+   "kind": "wikipedia",
+   "id": 0,
+   "query": "Demand response"
+  },
+  "img": "img/2026-12-11-5.jpg",
+  "credit": "Photo: Wikipedia"
+ },
+ "moves": [
+  {
+   "text": "Read the Beebop funding story and note how it differs from Axle's model.",
+   "link": {
+    "kind": "article",
+    "id": 9,
+    "query": ""
+   }
+  },
+  {
+   "text": "Follow Octopus Energy on LinkedIn and study its Kraken India approach before your interview.",
+   "link": {
+    "kind": "linkedin",
+    "id": 0,
+    "query": "Octopus Energy"
+   }
+  },
+  {
+   "text": "Post a short LinkedIn comment on Beebop's raise, using your NESO view on flexibility.",
+   "link": {
+    "kind": "article",
+    "id": 70,
+    "query": ""
+   }
+  }
+ ],
+ "takeaways": [
+  {
+   "emoji": "",
+   "text": "Octopus is taking virtual power plants to India, so expect Axle questions on new markets.",
+   "id": 2
+  },
+  {
+   "emoji": "",
+   "text": "Beebop raised $20m for home flexibility in Europe and the US, so competition is growing.",
+   "id": 9
+  },
+  {
+   "emoji": "",
+   "text": "Battery costs fell only 9% this year, so device economics tighten for flexibility firms.",
+   "id": 33
+  }
+ ],
+ "top3": [
+  {
+   "id": 9,
+   "headline": "Beebop raises $20m for home flexibility",
+   "bullets": [
+    "Series A of $20 million, led by Left Lane Capital.",
+    "Platform targets home batteries and EVs in Europe and the US."
+   ],
+   "why": "A funded rival is targeting the same home devices and the same markets as Axle.",
+   "use": "Add Beebop to your competitor map; expect an interview question on it.",
+   "use_link": {
+    "kind": "article",
+    "id": 9,
+    "query": ""
+   },
+   "country": "Global",
+   "wiki": "Home energy storage",
+   "paywall": false,
+   "img": "img/2026-12-11-1.jpg",
+   "credit": "Photo: Wikipedia"
+  },
+  {
+   "id": 2,
+   "headline": "Octopus buys majority of Flock in India",
+   "bullets": [
+    "Octopus Energy takes a majority stake in Flock Energy.",
+    "The aim is to launch a virtual power plant in India."
+   ],
+   "why": "The biggest GB rival is picking its overseas markets; Axle will be compared to it.",
+   "use": "Cite this in interviews as proof GB flexibility players are expanding abroad.",
+   "use_link": {
+    "kind": "article",
+    "id": 2,
+    "query": ""
+   },
+   "country": "India",
+   "wiki": "Smart meter",
+   "paywall": false,
+   "img": "img/2026-12-11-2.jpg",
+   "credit": "Photo: Wikipedia"
+  },
+  {
+   "id": 33,
+   "headline": "Battery price falls slow sharply in 2026",
+   "bullets": [
+    "Turnkey battery system prices fell just 9% year on year.",
+    "Lithium-ion prices are rising again, per BNEF."
+   ],
+   "why": "Slower cost falls change the revenue per device that flexibility business cases need.",
+   "use": "Mention this when you discuss unit economics and device costs.",
+   "use_link": {
+    "kind": "article",
+    "id": 33,
+    "query": ""
+   },
+   "country": "Global",
+   "wiki": "Battery storage power station",
+   "paywall": false,
+   "img": "img/2026-12-11-3.jpg",
+   "credit": "Photo: Wikipedia"
+  },
+  {
+   "id": 24,
+   "headline": "German co-located batteries nearly match standalone",
+   "bullets": [
+    "Co-located revenues were 3.9% below standalone in 12 months to June 2026.",
+    "Real-time generation data helped lift returns."
+   ],
+   "why": "Germany is a likely Axle market, and data access drives flexibility revenue there.",
+   "use": "Use this as a Germany revenue fact in your market-entry talk.",
+   "use_link": {
+    "kind": "article",
+    "id": 24,
+    "query": ""
+   },
+   "country": "Germany",
+   "wiki": "Solar power plant",
+   "paywall": false,
+   "img": "img/2026-12-11-4.jpg",
+   "credit": ""
+  }
+ ],
+ "sections": []
+}
