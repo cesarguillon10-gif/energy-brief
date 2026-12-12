@@ -1,0 +1,174 @@
+{
+ "takeaways": [
+  {
+   "emoji": "",
+   "text": "Octopus is buying into India's home flexibility, so Axle's rivals are expanding fast abroad.",
+   "id": 2
+  },
+  {
+   "emoji": "",
+   "text": "Beebop raised $20m with 1.8 GW connected, so flexibility funding is still flowing.",
+   "id": 21
+  },
+  {
+   "emoji": "",
+   "text": "Home batteries now deliver real grid services in Australia and Germany, which is useful interview proof.",
+   "id": 14
+  }
+ ],
+ "top3": [
+  {
+   "id": 2,
+   "headline": "Octopus buys into India's home flexibility",
+   "bullets": [
+    "Octopus takes a majority stake in Flock Energy.",
+    "Plan is India's largest consumer-led virtual power plant (VPP)."
+   ],
+   "why": "Octopus is taking its Kraken-style flexibility model into new countries, so it is Axle's closest rival abroad.",
+   "use": "Add Octopus and Flock to your competitor map; expect a question on market entry by acquisition.",
+   "use_link": {
+    "kind": "article",
+    "id": 2,
+    "query": ""
+   },
+   "country": "India",
+   "wiki": "Smart meter",
+   "paywall": false,
+   "img": "img/2026-12-12-1.jpg",
+   "credit": "Photo: Wikipedia"
+  },
+  {
+   "id": 21,
+   "headline": "Beebop raises $20m for flexibility",
+   "bullets": [
+    "Beebop raised $20 million in new funding.",
+    "It reports 1.8 GW of connected flexibility."
+   ],
+   "why": "Investors still back flexibility platforms, and Beebop is a scaled peer Axle will be compared with.",
+   "use": "Research Beebop's customers and countries; it may come up as a competitor.",
+   "use_link": {
+    "kind": "linkedin",
+    "id": 0,
+    "query": "Beebop"
+   },
+   "country": "Global",
+   "wiki": "Demand response",
+   "paywall": false,
+   "img": "img/2026-12-12-2.jpg",
+   "credit": "Photo: Wikipedia"
+  },
+  {
+   "id": 8,
+   "headline": "Flower and Uniper sign German battery deal",
+   "bullets": [
+    "Seven-year battery flexibility agreement.",
+    "Signed in Germany between Flower and Uniper."
+   ],
+   "why": "A utility is locking in long-term flexibility from a specialist, which is the partnership model Axle would pursue.",
+   "use": "Study this deal as an example of a utility partnership for your Germany view.",
+   "use_link": {
+    "kind": "article",
+    "id": 8,
+    "query": ""
+   },
+   "country": "Germany",
+   "wiki": "Battery storage power station",
+   "paywall": false,
+   "img": "img/2026-12-12-3.jpg",
+   "credit": "Photo: Wikipedia"
+  },
+  {
+   "id": 31,
+   "headline": "US permitting law may lift VPPs",
+   "bullets": [
+    "New US permitting law includes provisions for virtual power plants.",
+    "Canary Media says VPPs may finally take off."
+   ],
+   "why": "US VPP rules could open a large market that Axle may eye later.",
+   "use": "Read this and note the VPP provisions for a US market view.",
+   "use_link": {
+    "kind": "article",
+    "id": 31,
+    "query": ""
+   },
+   "country": "United States",
+   "wiki": "Virtual power plant",
+   "paywall": false,
+   "img": "img/2026-12-12-4.jpg",
+   "credit": ""
+  },
+  {
+   "id": 14,
+   "headline": "5,000 home batteries support Western Australia grid",
+   "bullets": [
+    "A VPP of 5,000 orchestrated home batteries delivered 48 MWh.",
+    "It supported the Western Australia (WA) grid."
+   ],
+   "why": "It is proof that home batteries can serve the grid at scale, which is Axle's core pitch.",
+   "use": "Cite this in interviews as proof home flexibility works at scale.",
+   "use_link": {
+    "kind": "article",
+    "id": 14,
+    "query": ""
+   },
+   "country": "Australia",
+   "wiki": "Home energy storage",
+   "paywall": false,
+   "img": "img/2026-12-12-5.jpg",
+   "credit": "Photo: Wikipedia"
+  }
+ ],
+ "moves": [
+  {
+   "text": "Read the Octopus and Flock story, then list three reasons Octopus chose India for your interview notes.",
+   "link": {
+    "kind": "article",
+    "id": 2,
+    "query": ""
+   }
+  },
+  {
+   "text": "Follow Octopus Energy on LinkedIn and watch how its team describes the India launch.",
+   "link": {
+    "kind": "linkedin",
+    "id": 0,
+    "query": "Octopus Energy"
+   }
+  },
+  {
+   "text": "Post a short LinkedIn comment on the WA home battery VPP, using your NESO flexibility view.",
+   "link": {
+    "kind": "article",
+    "id": 14,
+    "query": ""
+   }
+  }
+ ],
+ "learn": {
+  "title": "Smart meter rollout shapes market entry",
+  "bullets": [
+   "Flexibility pays only if you can measure use in short time blocks.",
+   "Rollout speed differs by country, so check it before choosing a market.",
+   "The EU is setting smart meter deployment targets across member states."
+  ],
+  "so_what": "Smart meter coverage is a quick screen when you rank new countries for Axle.",
+  "topic": "Smart meter rollout by country",
+  "wiki": "Smart meter",
+  "link": {
+   "kind": "wikipedia",
+   "id": 0,
+   "query": "Smart meter"
+  },
+  "img": "img/2026-12-12-6.jpg",
+  "credit": "Photo: Wikipedia"
+ },
+ "interview": {
+  "question": "Why might Axle enter a new country by partnering instead of acquiring?",
+  "answer": [
+   "Partners bring customers and licences, so pilots start faster and cost less.",
+   "At Cornwall Insight I assessed route-to-market deals, so I can test partner quality.",
+   "At NESO I saw how market access rules slow new entrants."
+  ]
+ },
+ "sections": []
+}
