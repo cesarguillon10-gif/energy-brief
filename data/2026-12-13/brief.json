@@ -1,0 +1,154 @@
+{
+ "takeaways": [
+  {
+   "emoji": "",
+   "text": "Australia's home battery rebate is working, so it is a live model for Axle's home-device markets.",
+   "id": 4
+  },
+  {
+   "emoji": "",
+   "text": "Greece now allows shared renewables and storage up to 6 MW, so new local flexibility customers may appear.",
+   "id": 2
+  },
+  {
+   "emoji": "",
+   "text": "Spain is adding 2,500 charge points, so Spain looks like a growing EV flexibility market.",
+   "id": 7
+  }
+ ],
+ "top3": [
+  {
+   "id": 4,
+   "headline": "Australia defends its home battery rebate",
+   "bullets": [
+    "Regulator says complaints are under 1% of Cheaper Home Battery installs.",
+    "It aims to calm worries about consumer protection and safety risks."
+   ],
+   "why": "Fast home battery growth in Australia brings scrutiny, and similar rules could follow in other markets.",
+   "use": "Cite this in interviews as an example of consumer trust risks in a subsidy-led home battery market.",
+   "use_link": {
+    "kind": "article",
+    "id": 4,
+    "query": ""
+   },
+   "country": "Australia",
+   "wiki": "Battery storage power station",
+   "paywall": false,
+   "img": "img/2026-12-13-1.jpg",
+   "credit": ""
+  },
+  {
+   "id": 2,
+   "headline": "Greece legalises shared renewable power",
+   "bullets": [
+    "Greece has transposed EU energy sharing rules into law.",
+    "Households, SMEs and public bodies can share up to 6 MW of renewables or storage."
+   ],
+   "why": "Energy sharing creates new customer groups and a possible route for home flexibility in Greece.",
+   "use": "Add Greece to your long list of countries and note energy sharing as an entry angle.",
+   "use_link": {
+    "kind": "article",
+    "id": 2,
+    "query": ""
+   },
+   "country": "Greece",
+   "wiki": "Solar panel",
+   "paywall": false,
+   "img": "img/2026-12-13-2.jpg",
+   "credit": ""
+  },
+  {
+   "id": 5,
+   "headline": "Uniper signs 96 MW battery deal",
+   "bullets": [
+    "Uniper signed a seven-year deal for 96 MW of battery capacity.",
+    "The long contract shows a large utility buying battery flexibility."
+   ],
+   "why": "Utilities are locking in flexibility capacity, which sets a price benchmark for what Axle can offer.",
+   "use": "Follow Uniper on LinkedIn; it is a possible partner or competitor for flexibility in Europe.",
+   "use_link": {
+    "kind": "linkedin",
+    "id": 0,
+    "query": "Uniper"
+   },
+   "country": "Germany",
+   "wiki": "Battery storage power station",
+   "paywall": false,
+   "img": "img/2026-12-13-3.jpg",
+   "credit": "Photo: Wikipedia"
+  },
+  {
+   "id": 7,
+   "headline": "Lidl, Iberdrola and BP Pulse expand Spanish charging",
+   "bullets": [
+    "Plan covers over 2,500 charging points at more than 600 locations.",
+    "Electricity will come from 100% renewable sources."
+   ],
+   "why": "Large charging networks in Spain mean more controllable EV load and possible partners for Axle.",
+   "use": "Follow Iberdrola on LinkedIn; it is a likely partner in Spain.",
+   "use_link": {
+    "kind": "linkedin",
+    "id": 0,
+    "query": "Iberdrola"
+   },
+   "country": "Spain",
+   "wiki": "Charging station",
+   "paywall": false,
+   "img": "img/2026-12-13-4.jpg",
+   "credit": ""
+  }
+ ],
+ "moves": [
+  {
+   "text": "Read the Australia home battery story and write two lines on what GB could learn from it.",
+   "link": {
+    "kind": "article",
+    "id": 4,
+    "query": ""
+   }
+  },
+  {
+   "text": "Search for a 5-minute summary of Spain's EV charging market rules; Axle may enter Spain early.",
+   "link": {
+    "kind": "google",
+    "id": 0,
+    "query": "Spain EV smart charging flexibility market rules explained"
+   }
+  },
+  {
+   "text": "Follow Axle Energy on LinkedIn and comment on one recent post with your NESO view.",
+   "link": {
+    "kind": "linkedin",
+    "id": 0,
+    "query": "Axle Energy"
+   }
+  }
+ ],
+ "learn": {
+  "title": "Ireland's DS3 system services",
+  "bullets": [
+   "DS3 is Ireland's programme to run the grid with high wind and solar.",
+   "It pays providers for fast, flexible services that keep frequency stable.",
+   "Ireland is a small, English-speaking, wind-heavy market close to GB."
+  ],
+  "so_what": "Ireland is an easy first country to compare with GB, so expect questions on it.",
+  "topic": "Ireland's DS3",
+  "wiki": "Wind farm",
+  "link": {
+   "kind": "google",
+   "id": 0,
+   "query": "EirGrid DS3 system services explained for batteries and demand response"
+  },
+  "img": "img/2026-12-13-5.jpg",
+  "credit": "Photo: Wikipedia"
+ },
+ "interview": {
+  "question": "How would you judge if a new country is ready for Axle?",
+  "answer": [
+   "Check market access: can small home devices join flexibility markets? I did this at Ofgem.",
+   "Check price signals and smart meter coverage, as I did at Cornwall Insight.",
+   "Test partner options, like suppliers and grid operators, using my NESO contacts."
+  ]
+ },
+ "sections": []
+}
