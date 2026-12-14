@@ -1,0 +1,154 @@
+{
+ "interview": {
+  "question": "Octopus is building virtual power plants in India. How would you pick Axle's first market?",
+  "answer": [
+   "Score markets on market access, device base, price spreads and partner availability.",
+   "At NESO I shaped flexibility market design, so I know access rules decide revenue.",
+   "At Cornwall Insight I tested route-to-market and flexibility deals, so I would model revenue per device first."
+  ]
+ },
+ "learn": {
+  "title": "Why flexibility markets can overbuild",
+  "bullets": [
+   "Batteries earn from price spreads. More batteries means smaller spreads over time.",
+   "California and Northern Europe show fast battery growth can cut revenue per MW.",
+   "Home devices need stacked revenues, not just one market, to stay profitable."
+  ],
+  "so_what": "You can explain why Axle must test revenue falls in each new country, not just today's prices.",
+  "topic": "Market saturation and revenue cannibalisation",
+  "wiki": "Battery storage power station",
+  "link": {
+   "kind": "article",
+   "id": 50,
+   "query": ""
+  },
+  "img": "img/2026-12-14-5.jpg",
+  "credit": "Photo: Wikipedia"
+ },
+ "moves": [
+  {
+   "text": "Read Octopus's Flock Energy news and write three lines on why India suits a consumer-led virtual power plant.",
+   "link": {
+    "kind": "article",
+    "id": 2,
+    "query": ""
+   }
+  },
+  {
+   "text": "Follow Renault's mobility and energy team on LinkedIn; V2G for flats could shape Axle's device partners.",
+   "link": {
+    "kind": "linkedin",
+    "id": 0,
+    "query": "Renault Group"
+   }
+  },
+  {
+   "text": "Scan Axle Energy's LinkedIn page and note which countries and device partners it names.",
+   "link": {
+    "kind": "linkedin",
+    "id": 0,
+    "query": "Axle Energy"
+   }
+  }
+ ],
+ "takeaways": [
+  {
+   "emoji": "",
+   "text": "Octopus is buying into India's flexibility market, so Axle's rivals are expanding abroad fast.",
+   "id": 2
+  },
+  {
+   "emoji": "",
+   "text": "Renault launched V2G for apartment blocks, so car makers are becoming flexibility partners.",
+   "id": 40
+  },
+  {
+   "emoji": "",
+   "text": "Uniper signed a seven-year German battery flexibility deal, so Germany stays crowded and competitive.",
+   "id": 4
+  }
+ ],
+ "top3": [
+  {
+   "id": 2,
+   "headline": "Octopus buys majority of India's Flock Energy",
+   "bullets": [
+    "Octopus takes a majority stake in Noida startup Flock Energy.",
+    "Goal: India's largest consumer-led virtual power plant (VPP)."
+   ],
+   "why": "Axle's biggest rival model is going international, and it is moving into emerging markets.",
+   "use": "Cite this in interviews as proof that buying local startups is a market-entry route.",
+   "use_link": {
+    "kind": "article",
+    "id": 2,
+    "query": ""
+   },
+   "country": "India",
+   "wiki": "Electricity pylon",
+   "paywall": false,
+   "img": "img/2026-12-14-1.jpg",
+   "credit": "Photo: Wikipedia"
+  },
+  {
+   "id": 40,
+   "headline": "Renault launches V2G for apartment buildings",
+   "bullets": [
+    "Renault and Tohmo launch Europe's first bidirectional charging offer for flats.",
+    "Aimed at apartment buildings, a hard segment for home flexibility."
+   ],
+   "why": "Car makers are now selling flexibility offers directly, which changes who Axle partners with.",
+   "use": "Add Renault and Tohmo to your device-partner map before any interview.",
+   "use_link": {
+    "kind": "article",
+    "id": 40,
+    "query": ""
+   },
+   "country": "Europe",
+   "wiki": "Vehicle-to-grid",
+   "paywall": false,
+   "img": "img/2026-12-14-2.jpg",
+   "credit": "Photo: Wikipedia"
+  },
+  {
+   "id": 4,
+   "headline": "Uniper signs 96 MW German battery flexibility deal",
+   "bullets": [
+    "Seven-year deal for 96 MW of battery storage flexibility.",
+    "Located in Germany, a likely early Axle market."
+   ],
+   "why": "Large batteries compete with home devices for flexibility revenue in Germany.",
+   "use": "Note this as evidence that Germany is competitive, then prepare your view on Axle's niche.",
+   "use_link": {
+    "kind": "article",
+    "id": 4,
+    "query": ""
+   },
+   "country": "Germany",
+   "wiki": "Battery storage power station",
+   "paywall": false,
+   "img": "img/2026-12-14-3.jpg",
+   "credit": "Photo: Wikipedia"
+  },
+  {
+   "id": 25,
+   "headline": "Kraken nears 100M accounts, weighs IPO",
+   "bullets": [
+    "Kraken is close to 100 million energy accounts.",
+    "It posted a £54.9M loss and is weighing an IPO."
+   ],
+   "why": "Kraken is the biggest platform rival and a possible partner for suppliers Axle targets.",
+   "use": "Prepare a two-line view on Kraken as both competitor and partner.",
+   "use_link": {
+    "kind": "article",
+    "id": 25,
+    "query": ""
+   },
+   "country": "Global",
+   "wiki": "Control room",
+   "paywall": false,
+   "img": "img/2026-12-14-4.jpg",
+   "credit": "Photo: Wikipedia"
+  }
+ ],
+ "sections": []
+}
