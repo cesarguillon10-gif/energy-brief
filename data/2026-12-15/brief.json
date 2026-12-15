@@ -1,0 +1,134 @@
+{
+ "takeaways": [
+  {
+   "emoji": "",
+   "text": "Octopus buys most of India's Flock Energy, so flexibility firms are racing into new countries.",
+   "id": 10
+  },
+  {
+   "emoji": "",
+   "text": "Nordic battery overbuild could squeeze prices, so home flexibility revenue there may be thinner.",
+   "id": 34
+  },
+  {
+   "emoji": "",
+   "text": "GridBeyond grew MW under management 300% in five years, so a rival is scaling fast.",
+   "id": 11
+  }
+ ],
+ "top3": [
+  {
+   "id": 10,
+   "headline": "Octopus takes majority of India's Flock Energy",
+   "bullets": [
+    "Octopus Energy has bought a majority stake in Flock Energy, an Indian energy tech startup.",
+    "The aim is to launch virtual power plants (VPPs) in India."
+   ],
+   "why": "A big competitor is entering a new country by buying a local partner.",
+   "use": "Cite this in interviews as an example of buy-in market entry, and compare it with Axle's options.",
+   "use_link": {
+    "kind": "article",
+    "id": 10,
+    "query": ""
+   },
+   "country": "India",
+   "wiki": "Smart meter",
+   "paywall": false,
+   "img": "img/2026-12-15-1.jpg",
+   "credit": "Photo: Wikipedia"
+  },
+  {
+   "id": 34,
+   "headline": "Nordic battery overbuild risk for Denmark, Finland",
+   "bullets": [
+    "Aurora Energy Research models what too much grid battery capacity would do in Denmark and Finland.",
+    "Overbuild would cut price spreads and revenue for flexible assets."
+   ],
+   "why": "Large batteries can cannibalise the prices that home devices need to earn from.",
+   "use": "Read this before discussing any Nordic market, and raise the saturation risk in interviews.",
+   "use_link": {
+    "kind": "article",
+    "id": 34,
+    "query": ""
+   },
+   "country": "Denmark",
+   "wiki": "Battery storage power station",
+   "paywall": false,
+   "img": "img/2026-12-15-2.jpg",
+   "credit": "Photo: Wikipedia"
+  },
+  {
+   "id": 11,
+   "headline": "GridBeyond posts record growth",
+   "bullets": [
+    "MW under management is up 300% over five years.",
+    "New client wins doubled in 2026 compared with 2025."
+   ],
+   "why": "GridBeyond is a flexibility competitor that is scaling quickly across markets.",
+   "use": "Add GridBeyond to your competitor map; expect a question on it.",
+   "use_link": {
+    "kind": "article",
+    "id": 11,
+    "query": ""
+   },
+   "country": "United Kingdom",
+   "wiki": "Control room",
+   "paywall": false,
+   "img": "img/2026-12-15-3.jpg",
+   "credit": ""
+  }
+ ],
+ "moves": [
+  {
+   "text": "Read the Octopus and Flock story and write three lines on why a buy-in suits India.",
+   "link": {
+    "kind": "article",
+    "id": 10,
+    "query": ""
+   }
+  },
+  {
+   "text": "Follow Flock Energy on LinkedIn and note who leads its flexibility work.",
+   "link": {
+    "kind": "linkedin",
+    "id": 0,
+    "query": "Flock Energy"
+   }
+  },
+  {
+   "text": "Skim GridBeyond's business and list how it differs from Axle's home device focus.",
+   "link": {
+    "kind": "linkedin",
+    "id": 0,
+    "query": "GridBeyond"
+   }
+  }
+ ],
+ "learn": {
+  "title": "Why price spreads drive battery revenue",
+  "bullets": [
+   "Spread is the gap between low and high power prices in a day.",
+   "Batteries earn by charging at low prices and selling at high ones.",
+   "More batteries push spreads down, so each device earns less."
+  ],
+  "so_what": "You can judge fast whether a new country still has room for home flexibility revenue.",
+  "topic": "Price spreads and arbitrage",
+  "wiki": "Battery storage power station",
+  "link": {
+   "kind": "wikipedia",
+   "id": 0,
+   "query": "Energy arbitrage"
+  },
+  "img": "img/2026-12-15-4.jpg",
+  "credit": "Photo: Wikipedia"
+ },
+ "interview": {
+  "question": "Why might a startup buy a local firm instead of entering alone?",
+  "answer": [
+   "Speed: it gives instant licences, customers and local market knowledge.",
+   "At Cornwall Insight I saw route-to-market choices decide project returns.",
+   "At NESO I saw how market rules differ and slow newcomers."
+  ]
+ },
+ "sections": []
+}
