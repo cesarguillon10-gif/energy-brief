@@ -1,0 +1,154 @@
+{
+ "interview": {
+  "question": "How would you pick Axle's next country for home flexibility?",
+  "answer": [
+   "Score markets on rules, device base and revenue per device, as I did at NESO.",
+   "Check market access first: balancing rules, aggregator rights, and smart meter coverage.",
+   "Use my Ofgem and Cornwall Insight work to test supplier partner appetite before any pilot."
+  ]
+ },
+ "learn": {
+  "title": "How flexibility trading platforms work",
+  "bullets": [
+   "A trading platform links many small assets to a market, often through an aggregator.",
+   "It bids device flexibility into day-ahead, intraday or balancing markets, then settles revenue.",
+   "Hive Power and chargecloud show charging parks can be traded like a small power plant."
+  ],
+  "so_what": "You can explain how Axle gets device flexibility into markets, and how partners could do the same.",
+  "topic": "Flexibility trading and aggregation",
+  "wiki": "Demand response",
+  "link": {
+   "kind": "wikipedia",
+   "id": 0,
+   "query": "Demand response"
+  },
+  "img": "img/2026-12-16-5.jpg",
+  "credit": "Photo: Wikipedia"
+ },
+ "moves": [
+  {
+   "text": "Read the 1KOMMA5° complaint story; prepare a two-line view on subsidy bias against home flexibility.",
+   "link": {
+    "kind": "article",
+    "id": 48,
+    "query": ""
+   }
+  },
+  {
+   "text": "Follow Hive Power on LinkedIn; note how it sells charger flexibility into markets.",
+   "link": {
+    "kind": "linkedin",
+    "id": 0,
+    "query": "Hive Power"
+   }
+  },
+  {
+   "text": "Skim France's Flex Ready launch and list how it differs from NEBEF.",
+   "link": {
+    "kind": "article",
+    "id": 12,
+    "query": ""
+   }
+  }
+ ],
+ "takeaways": [
+  {
+   "emoji": "",
+   "text": "1KOMMA5° is suing the EU over plant subsidies, so rules may favour big assets over home flexibility.",
+   "id": 48
+  },
+  {
+   "emoji": "",
+   "text": "Renault's apartment V2G in France shows car batteries becoming grid assets, so Axle gains a partner pool.",
+   "id": 13
+  },
+  {
+   "emoji": "",
+   "text": "Flex Ready in France and chargecloud's trading link show flexibility is becoming a standard product.",
+   "id": 12
+  }
+ ],
+ "top3": [
+  {
+   "id": 48,
+   "headline": "1KOMMA5° sues EU over power plant subsidies",
+   "bullets": [
+    "German home energy firm challenges Germany's €35.2B power plant subsidy scheme.",
+    "It claims the scheme discriminates against decentralised solutions."
+   ],
+   "why": "A close Axle peer is fighting for home flexibility's place in Germany's market design.",
+   "use": "Cite this in interviews as proof that Germany's rules are still contested.",
+   "use_link": {
+    "kind": "article",
+    "id": 48,
+    "query": ""
+   },
+   "country": "Germany",
+   "wiki": "Power station",
+   "paywall": false,
+   "img": "img/2026-12-16-1.jpg",
+   "credit": "Photo: Wikipedia"
+  },
+  {
+   "id": 13,
+   "headline": "Renault launches apartment V2G in France",
+   "bullets": [
+    "Renault and Tohmo offer vehicle-to-grid charging for French apartment buildings.",
+    "It targets shared buildings, a hard segment for home charging."
+   ],
+   "why": "Carmakers are building their own V2G offers, which change who Axle can partner with.",
+   "use": "Add Renault to your device-maker map; expect a question on V2G partners.",
+   "use_link": {
+    "kind": "article",
+    "id": 13,
+    "query": ""
+   },
+   "country": "France",
+   "wiki": "Vehicle-to-grid",
+   "paywall": false,
+   "img": "img/2026-12-16-2.jpg",
+   "credit": "Photo: Wikipedia"
+  },
+  {
+   "id": 12,
+   "headline": "France launches Flex Ready for flexibility",
+   "bullets": [
+    "Flex Ready aims to scale electrical flexibility in France.",
+    "France is an early Axle candidate with demand-response rules."
+   ],
+   "why": "A new French scheme could shape how Axle enters a likely market.",
+   "use": "Read this and compare it with GB flexibility products before interviews.",
+   "use_link": {
+    "kind": "article",
+    "id": 12,
+    "query": ""
+   },
+   "country": "France",
+   "wiki": "Smart meter",
+   "paywall": false,
+   "img": "img/2026-12-16-3.jpg",
+   "credit": "Photo: Wikipedia"
+  },
+  {
+   "id": 11,
+   "headline": "chargecloud adds Hive Power flexibility trading",
+   "bullets": [
+    "chargecloud adds flexibility trading for charging parks via Hive Power.",
+    "Charge point software firms are now moving into flexibility markets."
+   ],
+   "why": "Charger software firms are becoming competitors or partners to Axle.",
+   "use": "Add chargecloud and Hive Power to your competitor map.",
+   "use_link": {
+    "kind": "article",
+    "id": 11,
+    "query": ""
+   },
+   "country": "Germany",
+   "wiki": "Charging station",
+   "paywall": false,
+   "img": "img/2026-12-16-4.jpg",
+   "credit": "Photo: Wikipedia"
+  }
+ ],
+ "sections": []
+}
