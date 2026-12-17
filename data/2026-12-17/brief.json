@@ -1,0 +1,154 @@
+{
+ "takeaways": [
+  {
+   "emoji": "",
+   "text": "1Komma5 is fighting German plant subsidies, so rule changes there could hit home flexibility firms.",
+   "id": 61
+  },
+  {
+   "emoji": "",
+   "text": "Renault is selling V2G in France, so car makers now compete as flexibility partners.",
+   "id": 25
+  },
+  {
+   "emoji": "",
+   "text": "Octopus is adding US batteries, so expect it to be a global rival for Axle.",
+   "id": 3
+  }
+ ],
+ "top3": [
+  {
+   "id": 61,
+   "headline": "1Komma5 challenges German power plant subsidies",
+   "bullets": [
+    "1Komma5 Grad is challenging the EU approval of German power plant subsidies.",
+    "The subsidies cover new power plants, which compete with home flexibility."
+   ],
+   "why": "A home-energy rival is fighting for market share in Germany, a likely early Axle market.",
+   "use": "Add 1Komma5 to your competitor map; expect an interview question on Germany.",
+   "use_link": {
+    "kind": "article",
+    "id": 61,
+    "query": ""
+   },
+   "country": "Germany",
+   "wiki": "Power station",
+   "paywall": false,
+   "img": "img/2026-12-17-1.jpg",
+   "credit": "Photo: Wikipedia"
+  },
+  {
+   "id": 25,
+   "headline": "Renault and Tohmo bring V2G to flats",
+   "bullets": [
+    "Renault and Tohmo connect condominiums to the grid through V2G.",
+    "V2G means cars send power back to the grid."
+   ],
+   "why": "Car makers are moving into flexibility, which changes who Axle must partner with.",
+   "use": "Cite this in interviews as proof V2G is going mainstream in France.",
+   "use_link": {
+    "kind": "article",
+    "id": 25,
+    "query": ""
+   },
+   "country": "France",
+   "wiki": "Vehicle-to-grid",
+   "paywall": false,
+   "img": "img/2026-12-17-2.jpg",
+   "credit": "Photo: Wikipedia"
+  },
+  {
+   "id": 3,
+   "headline": "Octopus buys US solar and first battery",
+   "bullets": [
+    "Octopus bought 250 MW of solar in California and Illinois.",
+    "The smaller farm is its first US battery storage investment."
+   ],
+   "why": "Octopus, parent of Kraken, is growing in the US, so Axle will meet it abroad.",
+   "use": "Follow Octopus Energy on LinkedIn; know its US moves before any interview.",
+   "use_link": {
+    "kind": "linkedin",
+    "id": 0,
+    "query": "Octopus Energy"
+   },
+   "country": "United States",
+   "wiki": "Solar power plant",
+   "paywall": false,
+   "img": "img/2026-12-17-3.jpg",
+   "credit": ""
+  },
+  {
+   "id": 19,
+   "headline": "Elexon sets out a smarter flexible market",
+   "bullets": [
+    "Elexon published a piece on a smarter, more flexible energy market.",
+    "It explains what this could mean for everyone."
+   ],
+   "why": "Elexon shapes GB settlement rules, which decide how Axle gets paid at home.",
+   "use": "Read the Elexon piece and note two points to use as your GB view.",
+   "use_link": {
+    "kind": "article",
+    "id": 19,
+    "query": ""
+   },
+   "country": "United Kingdom",
+   "wiki": "Smart meter",
+   "paywall": false,
+   "img": "img/2026-12-17-4.jpg",
+   "credit": "Photo: Wikipedia"
+  }
+ ],
+ "moves": [
+  {
+   "text": "Read the Renault and Tohmo V2G story and note which partners Axle would need.",
+   "link": {
+    "kind": "article",
+    "id": 25,
+    "query": ""
+   }
+  },
+  {
+   "text": "Follow 1Komma5 on LinkedIn and list its three main products in your notes.",
+   "link": {
+    "kind": "linkedin",
+    "id": 0,
+    "query": "1Komma5"
+   }
+  },
+  {
+   "text": "Post a short LinkedIn comment on Octopus in the US, using your Ofgem market view.",
+   "link": {
+    "kind": "article",
+    "id": 3,
+    "query": ""
+   }
+  }
+ ],
+ "learn": {
+  "title": "V2G versus smart charging",
+  "bullets": [
+   "Smart charging only shifts when a car charges. It never sends power back.",
+   "V2G lets the car export power, so it can earn more per device.",
+   "V2G needs a compatible car and charger, plus grid rules that allow exports."
+  ],
+  "so_what": "You can explain which markets suit V2G and which only suit smart charging.",
+  "topic": "V2G basics",
+  "wiki": "Vehicle-to-grid",
+  "link": {
+   "kind": "wikipedia",
+   "id": 0,
+   "query": "Vehicle-to-grid"
+  },
+  "img": "img/2026-12-17-5.jpg",
+  "credit": "Photo: Wikipedia"
+ },
+ "interview": {
+  "question": "Octopus is expanding abroad. How should Axle compete against it?",
+  "answer": [
+   "Focus on a few markets where flexibility rules are open and revenue is clear.",
+   "Partner with local suppliers who lack their own software, as I saw at NESO.",
+   "Use my Cornwall Insight route-to-market work to model revenue per device."
+  ]
+ },
+ "sections": []
+}
