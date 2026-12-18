@@ -1,0 +1,134 @@
+{
+ "interview": {
+  "question": "Which country should Axle enter next for home heat pump flexibility, and why?",
+  "answer": [
+   "I would score markets on rules, device base and revenue per device.",
+   "At Ofgem and NESO I saw how market access rules decide who wins.",
+   "I would pilot with a supplier partner first, as Mitsubishi did with EnergyHub."
+  ]
+ },
+ "learn": {
+  "title": "Why the grid wants home heat pumps",
+  "bullets": [
+   "Heat pumps are big, flexible loads. They can shift use by hours.",
+   "In the US, utilities pay owners to join a virtual power plant (VPP).",
+   "Device makers like Mitsubishi now sell flexibility through partners such as EnergyHub."
+  ],
+  "so_what": "You can explain why heat pumps matter to Axle and who controls access to them.",
+  "topic": "Heat pump flexibility",
+  "wiki": "Heat pump",
+  "link": {
+   "kind": "wikipedia",
+   "id": 0,
+   "query": "Heat pump"
+  },
+  "img": "img/2026-12-18-4.jpg",
+  "credit": "Photo: Wikipedia"
+ },
+ "moves": [
+  {
+   "text": "Read the Mitsubishi ComfortFLEX story and note how the maker, EnergyHub and utilities split roles.",
+   "link": {
+    "kind": "article",
+    "id": 4,
+    "query": ""
+   }
+  },
+  {
+   "text": "Follow EnergyHub on LinkedIn; it is a US peer to study for partnership models.",
+   "link": {
+    "kind": "linkedin",
+    "id": 0,
+    "query": "EnergyHub"
+   }
+  },
+  {
+   "text": "Post a short LinkedIn comment on Octopus entering India, with your view on Kraken's export model.",
+   "link": {
+    "kind": "article",
+    "id": 5,
+    "query": ""
+   }
+  }
+ ],
+ "takeaways": [
+  {
+   "emoji": "",
+   "text": "Mitsubishi pays heat pump owners to join VPPs, so device makers now compete for flexibility.",
+   "id": 4
+  },
+  {
+   "emoji": "",
+   "text": "Octopus buys into an Indian VPP, so Axle's rival keeps expanding abroad.",
+   "id": 5
+  },
+  {
+   "emoji": "",
+   "text": "Beebop raised $20m for home batteries, so funding for home flexibility rivals keeps flowing.",
+   "id": 28
+  }
+ ],
+ "top3": [
+  {
+   "id": 4,
+   "headline": "Mitsubishi launches heat pump flexibility programme",
+   "bullets": [
+    "Mitsubishi Electric Trane US launched ComfortFLEX with EnergyHub for utility programmes.",
+    "Owners can earn up to $100 for signing up."
+   ],
+   "why": "A major device maker now sells flexibility, which could squeeze software start-ups.",
+   "use": "Cite this in interviews as proof heat pump flexibility is going mainstream.",
+   "use_link": {
+    "kind": "article",
+    "id": 4,
+    "query": ""
+   },
+   "country": "United States",
+   "wiki": "Heat pump",
+   "paywall": false,
+   "img": "img/2026-12-18-1.jpg",
+   "credit": "Photo: Wikipedia"
+  },
+  {
+   "id": 5,
+   "headline": "Octopus buys stake in Indian VPP",
+   "bullets": [
+    "Octopus acquired a stake in a virtual power plant in India.",
+    "Shows Octopus is exporting its flexibility model to new markets."
+   ],
+   "why": "Octopus is a direct rival for Axle in picking new countries early.",
+   "use": "Add Octopus India to your competitor map; expect a question on it.",
+   "use_link": {
+    "kind": "linkedin",
+    "id": 0,
+    "query": "Octopus Energy"
+   },
+   "country": "India",
+   "wiki": "Transmission tower",
+   "paywall": false,
+   "img": "img/2026-12-18-2.jpg",
+   "credit": "Photo: Wikipedia"
+  },
+  {
+   "id": 28,
+   "headline": "Beebop raises $20m for home batteries",
+   "bullets": [
+    "Beebop raised $20 million to turn home batteries into grid capacity.",
+    "Another funded rival in home battery flexibility."
+   ],
+   "why": "Investors back home battery flexibility, so competition for partners grows.",
+   "use": "Add Beebop to your competitor list and check its target markets.",
+   "use_link": {
+    "kind": "article",
+    "id": 28,
+    "query": ""
+   },
+   "country": "United States",
+   "wiki": "Battery storage power station",
+   "paywall": false,
+   "img": "img/2026-12-18-3.jpg",
+   "credit": "Photo: Wikipedia"
+  }
+ ],
+ "sections": []
+}
