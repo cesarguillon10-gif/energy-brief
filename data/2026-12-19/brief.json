@@ -1,0 +1,134 @@
+{
+ "takeaways": [
+  {
+   "emoji": "",
+   "text": "GB paused grid offers for 2031-35 projects, so connection queues stay a barrier for rivals.",
+   "id": 41
+  },
+  {
+   "emoji": "",
+   "text": "Germany passed its 2027 renewables law and grid package, so rules for home flexibility are changing.",
+   "id": 4
+  },
+  {
+   "emoji": "",
+   "text": "Germany's big batteries reach final investment decision, so home flexibility faces tougher competition on price.",
+   "id": 43
+  }
+ ],
+ "top3": [
+  {
+   "id": 41,
+   "headline": "GB resets Gate 2 Phase 2 grid connections",
+   "bullets": [
+    "DESNZ halts Gate 2 Phase 2 offers for projects connecting 2031 to 2035.",
+    "Ministers say the queue is far above deployment targets."
+   ],
+   "why": "Slow grid connections raise the value of flexible demand that works with the existing network.",
+   "use": "Cite this in interviews as a driver for home flexibility demand in GB.",
+   "use_link": {
+    "kind": "article",
+    "id": 41,
+    "query": ""
+   },
+   "country": "United Kingdom",
+   "wiki": "Transmission tower",
+   "paywall": false,
+   "img": "img/2026-12-19-1.jpg",
+   "credit": ""
+  },
+  {
+   "id": 4,
+   "headline": "Germany approves 2027 renewables law",
+   "bullets": [
+    "Bundesrat approved the 2027 EEG (renewables law) and a grid connection package.",
+    "Key parts still need EU state aid approval."
+   ],
+   "why": "Germany is a likely early Axle market, and these rules shape device flexibility revenue.",
+   "use": "Read a summary of the new German grid package before any Axle conversation.",
+   "use_link": {
+    "kind": "article",
+    "id": 4,
+    "query": ""
+   },
+   "country": "Germany",
+   "wiki": "Wind farm",
+   "paywall": false,
+   "img": "img/2026-12-19-2.jpg",
+   "credit": ""
+  },
+  {
+   "id": 43,
+   "headline": "German batteries hit final investment decision",
+   "bullets": [
+    "EnBW took final investment decision on a 2.7GWh battery.",
+    "Luxcara builds 600MWh; ju:niz, Tesvolt and Envision reached ready-to-build on 240MWh."
+   ],
+   "why": "Large batteries compete for the same German flexibility revenue that home devices target.",
+   "use": "Mention this as a competition risk when you discuss German revenue per device.",
+   "use_link": {
+    "kind": "article",
+    "id": 43,
+    "query": ""
+   },
+   "country": "Germany",
+   "wiki": "Battery storage power station",
+   "paywall": false,
+   "img": "img/2026-12-19-3.jpg",
+   "credit": "Photo: Wikipedia"
+  }
+ ],
+ "moves": [
+  {
+   "text": "Read the DESNZ Gate 2 open letter and note two effects on flexibility demand.",
+   "link": {
+    "kind": "article",
+    "id": 41,
+    "query": ""
+   }
+  },
+  {
+   "text": "Follow Axle Energy on LinkedIn and comment on the GB connections pause with your NESO view.",
+   "link": {
+    "kind": "linkedin",
+    "id": 0,
+    "query": "Axle Energy"
+   }
+  },
+  {
+   "text": "Search for a short summary of Germany's 2027 EEG changes and note three points for home devices.",
+   "link": {
+    "kind": "google",
+    "id": 0,
+    "query": "Germany EEG 2027 amendment summary grid package flexibility"
+   }
+  }
+ ],
+ "learn": {
+  "title": "Grid connection queues and flexibility value",
+  "bullets": [
+   "Long connection queues delay new generation and storage projects.",
+   "Delays raise the value of flexible demand on the existing grid.",
+   "Network operators may pay for flexibility to avoid costly upgrades."
+  ],
+  "so_what": "You can explain why grid constraints create demand for Axle's services in any country.",
+  "topic": "Grid connection queues",
+  "wiki": "Electrical grid",
+  "link": {
+   "kind": "wikipedia",
+   "id": 0,
+   "query": "Electrical grid"
+  },
+  "img": "img/2026-12-19-4.jpg",
+  "credit": "Photo: Wikipedia"
+ },
+ "interview": {
+  "question": "How would grid connection delays affect Axle's expansion plans?",
+  "answer": [
+   "Delays raise the value of flexible demand, which needs no new grid connection.",
+   "At NESO I saw how queues shape market strategy.",
+   "I would check each country's connection backlog when ranking markets."
+  ]
+ },
+ "sections": []
+}
