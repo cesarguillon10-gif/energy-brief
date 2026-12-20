@@ -1,0 +1,134 @@
+{
+ "takeaways": [
+  {
+   "emoji": "",
+   "text": "US storage hit a record 6.7 GW in one quarter, so flexibility demand is growing.",
+   "id": 1
+  },
+  {
+   "emoji": "",
+   "text": "Italy saw its first negative prices, so price spreads now favour flexible home devices.",
+   "id": 3
+  },
+  {
+   "emoji": "",
+   "text": "GM added 900 fast chargers to its network, so car makers keep building charging platforms Axle may partner with.",
+   "id": 18
+  }
+ ],
+ "top3": [
+  {
+   "id": 3,
+   "headline": "Italy sees first negative power prices",
+   "bullets": [
+    "Day-ahead prices went negative in some zones on 14 October 2026.",
+    "Italy had not seen national-level negative prices before, partly due to slower solar growth."
+   ],
+   "why": "Negative prices create the price spreads that make smart device shifting valuable in Italy.",
+   "use": "Cite this in interviews as a sign Italy is becoming a stronger flexibility market.",
+   "use_link": {
+    "kind": "article",
+    "id": 3,
+    "query": ""
+   },
+   "country": "Italy",
+   "wiki": "Battery storage power station",
+   "paywall": false,
+   "img": "img/2026-12-20-1.jpg",
+   "credit": ""
+  },
+  {
+   "id": 1,
+   "headline": "US storage hits record quarter",
+   "bullets": [
+    "6.7 GW (16.2 GWh) installed in Q3 2026, a quarterly record.",
+    "Forecast: over 231 GW (787 GWh) cumulative by 2031."
+   ],
+   "why": "Fast US storage growth shows flexibility is going mainstream, but also adds competition for revenue.",
+   "use": "Quote the 231 GW forecast when you discuss how fast the US market is growing.",
+   "use_link": {
+    "kind": "article",
+    "id": 1,
+    "query": ""
+   },
+   "country": "United States",
+   "wiki": "Battery storage power station",
+   "paywall": false,
+   "img": "img/2026-12-20-2.jpg",
+   "credit": ""
+  },
+  {
+   "id": 18,
+   "headline": "GM adds 900 Red E chargers",
+   "bullets": [
+    "About 900 DC fast chargers join GM's Energy Pass network.",
+    "Works for Chevrolet, GMC and Cadillac drivers to find and pay."
+   ],
+   "why": "Car makers are building their own charging platforms, which changes who Axle can partner with.",
+   "use": "Follow GM Energy on LinkedIn; they are a possible partner on charging and V2G.",
+   "use_link": {
+    "kind": "linkedin",
+    "id": 0,
+    "query": "GM Energy"
+   },
+   "country": "United States",
+   "wiki": "Charging station",
+   "paywall": false,
+   "img": "img/2026-12-20-3.jpg",
+   "credit": ""
+  }
+ ],
+ "moves": [
+  {
+   "text": "Read a 5-minute summary of Italy's negative price event and its zonal market design.",
+   "link": {
+    "kind": "google",
+    "id": 0,
+    "query": "Italy negative electricity prices day-ahead market October 2026 zones"
+   }
+  },
+  {
+   "text": "Follow Axle Energy on LinkedIn and note its latest country announcements for interview prep.",
+   "link": {
+    "kind": "linkedin",
+    "id": 0,
+    "query": "Axle Energy"
+   }
+  },
+  {
+   "text": "Post a short LinkedIn comment on US storage growth, adding your NESO view on flexibility value.",
+   "link": {
+    "kind": "article",
+    "id": 1,
+    "query": ""
+   }
+  }
+ ],
+ "learn": {
+  "title": "Capture rates and negative prices",
+  "bullets": [
+   "Negative prices happen when supply is high and demand or export is low.",
+   "Devices that shift load to those hours earn or save more.",
+   "Too many batteries can shrink price spreads over time."
+  ],
+  "so_what": "You can explain why a market with new negative prices is worth a closer look.",
+  "topic": "Negative prices",
+  "wiki": "Electricity market",
+  "link": {
+   "kind": "wikipedia",
+   "id": 0,
+   "query": "Negative pricing"
+  },
+  "img": "img/2026-12-20-4.jpg",
+  "credit": "Photo: Wikipedia"
+ },
+ "interview": {
+  "question": "Which new country would you enter first, and why?",
+  "answer": [
+   "I would score markets on price spreads, rules and device base.",
+   "Italy is interesting: negative prices have just started, so spreads should grow.",
+   "My Ofgem and NESO work taught me to check market access first."
+  ]
+ },
+ "sections": []
+}
