@@ -1,0 +1,154 @@
+{
+ "takeaways": [
+  {
+   "emoji": "",
+   "text": "GB paused post-2030 grid offers, so storage and flexibility projects face a long wait.",
+   "id": 12
+  },
+  {
+   "emoji": "",
+   "text": "BKW and others are entering Poland's flexibility market, so Poland is a rising Axle target.",
+   "id": 11
+  },
+  {
+   "emoji": "",
+   "text": "A Tesla software update blocked home power use, showing device control risk for Axle.",
+   "id": 56
+  }
+ ],
+ "top3": [
+  {
+   "id": 12,
+   "headline": "GB pauses grid offers for 2031-2035 projects",
+   "bullets": [
+    "DESNZ halts Gate 2 Phase 2 connection offers for generation and battery storage.",
+    "Affects projects seeking to connect between 2031 and 2035."
+   ],
+   "why": "Fewer grid-scale batteries may connect, which raises the value of flexible home devices.",
+   "use": "Cite this in interviews as a reason demand-side flexibility matters more in GB.",
+   "use_link": {
+    "kind": "article",
+    "id": 12,
+    "query": ""
+   },
+   "country": "United Kingdom",
+   "wiki": "Transmission tower",
+   "paywall": false,
+   "img": "img/2026-12-21-1.jpg",
+   "credit": "Photo: Wikipedia"
+  },
+  {
+   "id": 11,
+   "headline": "BKW enters Poland's flexibility market",
+   "bullets": [
+    "BKW signs its first flexibility agreement in Poland.",
+    "BKW also backs Polish battery storage with a revenue floor."
+   ],
+   "why": "A European utility is moving into Poland, a possible Axle market and a competitor.",
+   "use": "Add BKW to your competitor and partner map; expect a Poland question.",
+   "use_link": {
+    "kind": "article",
+    "id": 11,
+    "query": ""
+   },
+   "country": "Poland",
+   "wiki": "Battery storage power station",
+   "paywall": false,
+   "img": "img/2026-12-21-2.jpg",
+   "credit": "Photo: Wikipedia"
+  },
+  {
+   "id": 56,
+   "headline": "Tesla update stops home power from third-party chargers",
+   "bullets": [
+    "A software update stopped a Tesla powering a Noosa home.",
+    "The owner complained to regulators about who controls devices."
+   ],
+   "why": "Axle relies on device access, and carmakers can change it with one update.",
+   "use": "Use this example to show you understand device API and control risk.",
+   "use_link": {
+    "kind": "article",
+    "id": 56,
+    "query": ""
+   },
+   "country": "Australia",
+   "wiki": "Vehicle-to-grid",
+   "paywall": false,
+   "img": "img/2026-12-21-3.jpg",
+   "credit": ""
+  },
+  {
+   "id": 6,
+   "headline": "Spain loses a third of spare grid capacity",
+   "bullets": [
+    "Spain's spare distribution capacity for new demand fell 33.1% since October 2025.",
+    "86.9% of 6,134 substations have no firm capacity available."
+   ],
+   "why": "Tight grids raise the value of flexibility in Spain.",
+   "use": "Mention Spain's grid limits as a case for flexibility in an entry discussion.",
+   "use_link": {
+    "kind": "article",
+    "id": 6,
+    "query": ""
+   },
+   "country": "Spain",
+   "wiki": "Electrical substation",
+   "paywall": false,
+   "img": "img/2026-12-21-4.jpg",
+   "credit": ""
+  }
+ ],
+ "moves": [
+  {
+   "text": "Search BKW's Poland flexibility deal and note two facts for an interview answer.",
+   "link": {
+    "kind": "article",
+    "id": 11,
+    "query": ""
+   }
+  },
+  {
+   "text": "Follow Axle Energy on LinkedIn and comment on the GB grid pause with your NESO view.",
+   "link": {
+    "kind": "linkedin",
+    "id": 0,
+    "query": "Axle Energy"
+   }
+  },
+  {
+   "text": "Read a short summary of Poland's capacity market and balancing rules; it may be an early Axle market.",
+   "link": {
+    "kind": "google",
+    "id": 0,
+    "query": "Poland balancing market demand response aggregators explained"
+   }
+  }
+ ],
+ "learn": {
+  "title": "Why device control rights matter",
+  "bullets": [
+   "Carmakers and device makers can change software access at any time.",
+   "Third-party control needs stable permissions, such as an API or a partnership.",
+   "Loss of access cuts revenue, because flexibility needs reliable control."
+  ],
+  "so_what": "You can explain device access risk and ask sharp questions about partnerships in interviews.",
+  "topic": "Device access risk",
+  "wiki": "Electric vehicle charging station",
+  "link": {
+   "kind": "wikipedia",
+   "id": 0,
+   "query": "Vehicle-to-grid"
+  },
+  "img": "img/2026-12-21-5.jpg",
+  "credit": "Photo: Wikipedia"
+ },
+ "interview": {
+  "question": "Which country should Axle enter next, and why?",
+  "answer": [
+   "Pick a market with clear flexibility rules, like Poland or Germany, and show your criteria.",
+   "Use my NESO market strategy work to rank market access and revenue.",
+   "Use Cornwall Insight experience to test route to market and partner options."
+  ]
+ },
+ "sections": []
+}
