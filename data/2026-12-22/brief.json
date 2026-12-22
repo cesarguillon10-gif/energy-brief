@@ -1,0 +1,134 @@
+{
+ "interview": {
+  "question": "Why would a home flexibility company buy another company's home battery business?",
+  "answer": [
+   "Owning the battery customers gives direct device control, which is the base of any flexibility revenue.",
+   "At NESO I saw that scale and control of assets decide who wins in balancing markets.",
+   "At Cornwall Insight I did route-to-market diligence, so I would test fit, customers and revenue per device."
+  ]
+ },
+ "learn": {
+  "title": "Reading a BESS market: GWh and what it means",
+  "bullets": [
+   "Germany now has over 38GWh of battery storage, mostly large grid batteries plus home systems.",
+   "Large batteries compete with home devices for the same price spreads and reserve products.",
+   "Axle must show home devices add value that big batteries cannot, such as local grid needs."
+  ],
+  "so_what": "You can explain to Axle why a crowded battery market changes which countries to enter first.",
+  "topic": "Large batteries vs home flexibility",
+  "wiki": "Battery storage power station",
+  "link": {
+   "kind": "wikipedia",
+   "id": 0,
+   "query": "Battery storage power station"
+  },
+  "img": "img/2026-12-22-4.jpg",
+  "credit": "Photo: Wikipedia"
+ },
+ "moves": [
+  {
+   "text": "Read the Mobility House and Sonnen news; note three reasons a charging firm buys a home battery firm.",
+   "link": {
+    "kind": "article",
+    "id": 33,
+    "query": ""
+   }
+  },
+  {
+   "text": "Follow The Mobility House on LinkedIn; they are a direct Axle competitor with V2G experience.",
+   "link": {
+    "kind": "linkedin",
+    "id": 0,
+    "query": "The Mobility House"
+   }
+  },
+  {
+   "text": "Search for how Germany's Mehrum and other big batteries affect home flexibility prices; prepare one comparison point.",
+   "link": {
+    "kind": "google",
+    "id": 0,
+    "query": "Germany large battery storage growth impact on flexibility prices aFRR"
+   }
+  }
+ ],
+ "takeaways": [
+  {
+   "emoji": "",
+   "text": "The Mobility House buys Sonnen's energy arm, so rivals are consolidating home flexibility.",
+   "id": 33
+  },
+  {
+   "emoji": "",
+   "text": "Renault's V2G offer in France shows home vehicle-to-grid is becoming a real product.",
+   "id": 3
+  },
+  {
+   "emoji": "",
+   "text": "Germany's batteries top 38GWh, so home flexibility faces tougher competition there.",
+   "id": 15
+  }
+ ],
+ "top3": [
+  {
+   "id": 33,
+   "headline": "The Mobility House buys Sonnen eServices",
+   "bullets": [
+    "The Mobility House is acquiring the energy business of home storage pioneer Sonnen.",
+    "Aim is to cut electricity costs for cars and homes to near zero."
+   ],
+   "why": "A key flexibility rival gains a large base of home batteries and customers.",
+   "use": "Add The Mobility House to your competitor map; expect an interview question on this deal.",
+   "use_link": {
+    "kind": "article",
+    "id": 33,
+    "query": ""
+   },
+   "country": "Germany",
+   "wiki": "Home energy storage",
+   "paywall": false,
+   "img": "img/2026-12-22-1.jpg",
+   "credit": ""
+  },
+  {
+   "id": 3,
+   "headline": "Renault and Tohmo launch V2G for flats",
+   "bullets": [
+    "Joint vehicle-to-grid offer for residents of multi-family homes in France.",
+    "Customers may save around €120 a year."
+   ],
+   "why": "Carmaker-backed V2G in France shows a likely Axle market and partner type.",
+   "use": "Cite this in interviews as proof home flexibility is going mainstream in France.",
+   "use_link": {
+    "kind": "article",
+    "id": 3,
+    "query": ""
+   },
+   "country": "France",
+   "wiki": "Vehicle-to-grid",
+   "paywall": false,
+   "img": "img/2026-12-22-2.jpg",
+   "credit": ""
+  },
+  {
+   "id": 15,
+   "headline": "German battery capacity passes 38GWh",
+   "bullets": [
+    "Germany's battery storage capacity now exceeds 38GWh.",
+    "Large projects like LEAG's 1.6GWh Mehrum plant keep arriving."
+   ],
+   "why": "Fast big-battery growth squeezes prices that home devices also chase.",
+   "use": "Use this to explain how market saturation could shape Axle's Germany entry.",
+   "use_link": {
+    "kind": "article",
+    "id": 15,
+    "query": ""
+   },
+   "country": "Germany",
+   "wiki": "Battery storage power station",
+   "paywall": false,
+   "img": "img/2026-12-22-3.jpg",
+   "credit": "Photo: Wikipedia"
+  }
+ ],
+ "sections": []
+}
