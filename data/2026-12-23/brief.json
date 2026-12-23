@@ -1,0 +1,174 @@
+{
+ "interview": {
+  "question": "Germany plans grid fees for storage. How would that change Axle's entry case there?",
+  "answer": [
+   "Grid fees cut battery margins, so I would re-run revenue per device with fees included.",
+   "At Ofgem I worked on distribution charging; fee design shapes who invests.",
+   "I would favour home devices that shift load, as they may face lighter charges."
+  ]
+ },
+ "learn": {
+  "title": "Grid fees and network charges for flexibility",
+  "bullets": [
+   "Network charges are paid for using the grid, often per kWh or per kW.",
+   "Storage can be charged twice: once when it charges, again when it exports.",
+   "Fee rules change revenue per device and decide which assets win in a market."
+  ],
+  "so_what": "You know Ofgem charging; use it to question any country's fee rules before Axle models revenue.",
+  "topic": "Grid fees and network charges",
+  "wiki": "Electricity pricing",
+  "link": {
+   "kind": "wikipedia",
+   "id": 0,
+   "query": "Electricity pricing"
+  },
+  "img": "img/2026-12-23-6.jpg",
+  "credit": "Photo: Wikipedia"
+ },
+ "moves": [
+  {
+   "text": "Search for the Bundesnetzagentur storage grid fee decision and note who pays and when.",
+   "link": {
+    "kind": "google",
+    "id": 0,
+    "query": "Bundesnetzagentur grid fees storage generators AgNes decision"
+   }
+  },
+  {
+   "text": "Skim the Bosch developer portal story and list which heat pump data Axle could use.",
+   "link": {
+    "kind": "article",
+    "id": 35,
+    "query": ""
+   }
+  },
+  {
+   "text": "Follow EnergyHub on LinkedIn; it is a US flexibility rival to Axle and worth knowing.",
+   "link": {
+    "kind": "linkedin",
+    "id": 0,
+    "query": "EnergyHub"
+   }
+  }
+ ],
+ "takeaways": [
+  {
+   "emoji": "",
+   "text": "Germany will charge grid fees to some storage, so battery and home flexibility economics shift.",
+   "id": 4
+  },
+  {
+   "emoji": "",
+   "text": "Bosch opened heat pump software interfaces, making device access easier for firms like Axle.",
+   "id": 35
+  },
+  {
+   "emoji": "",
+   "text": "GB balancing costs keep rising, so NESO market reform will stay a hot topic.",
+   "id": 6
+  }
+ ],
+ "top3": [
+  {
+   "id": 4,
+   "headline": "Germany to charge grid fees on storage",
+   "bullets": [
+    "Germany's regulator will charge grid fees to certain storage and solar operators.",
+    "Reuters and reNEWS both report a new generator grid charging regime."
+   ],
+   "why": "Germany is a likely early Axle market; fees change what flexibility earns there.",
+   "use": "Cite this in interviews as a live German rule risk you have already tracked.",
+   "use_link": {
+    "kind": "article",
+    "id": 4,
+    "query": ""
+   },
+   "country": "Germany",
+   "wiki": "Battery storage power station",
+   "paywall": false,
+   "img": "img/2026-12-23-1.jpg",
+   "credit": "Photo: Wikipedia"
+  },
+  {
+   "id": 35,
+   "headline": "Bosch opens heat pump developer portal",
+   "bullets": [
+    "Bosch Home Comfort launched cloud and local interfaces for heating systems.",
+    "It supports PV self-consumption, home energy management and building automation."
+   ],
+   "why": "Open device interfaces lower Axle's cost of connecting heat pumps at scale.",
+   "use": "Add Bosch to your device-maker partner map; expect a question on heat pump access.",
+   "use_link": {
+    "kind": "article",
+    "id": 35,
+    "query": ""
+   },
+   "country": "Germany",
+   "wiki": "Heat pump",
+   "paywall": false,
+   "img": "img/2026-12-23-2.jpg",
+   "credit": ""
+  },
+  {
+   "id": 6,
+   "headline": "NESO may need more cash for balancing",
+   "bullets": [
+    "NESO says it is likely to need more funding as balancing costs rise.",
+    "Costs are driven by price spikes from green power bottlenecks."
+   ],
+   "why": "Higher balancing costs raise pressure to pay flexibility for easing grid constraints.",
+   "use": "Use your NESO insight to comment on how home flexibility could cut these costs.",
+   "use_link": {
+    "kind": "article",
+    "id": 6,
+    "query": ""
+   },
+   "country": "United Kingdom",
+   "wiki": "Control room",
+   "paywall": false,
+   "img": "img/2026-12-23-3.jpg",
+   "credit": ""
+  },
+  {
+   "id": 99,
+   "headline": "GB market design fails battery success",
+   "bullets": [
+    "Energy-Storage.news says BESS is a success story failed by GB market design.",
+    "The UK government is not modernising the energy system fast enough."
+   ],
+   "why": "GB is Axle's home market; design gaps shape where flexibility revenue grows.",
+   "use": "Prepare a two-minute view on what GB market design should fix first.",
+   "use_link": {
+    "kind": "article",
+    "id": 99,
+    "query": ""
+   },
+   "country": "United Kingdom",
+   "wiki": "Battery storage power station",
+   "paywall": false,
+   "img": "img/2026-12-23-4.jpg",
+   "credit": "Photo: Wikipedia"
+  },
+  {
+   "id": 7,
+   "headline": "METUS and EnergyHub team up",
+   "bullets": [
+    "METUS and EnergyHub announced a partnership to expand grid flexibility.",
+    "EnergyHub is a US distributed flexibility software provider."
+   ],
+   "why": "Shows rivals building partner networks, a model Axle may copy abroad.",
+   "use": "Add EnergyHub to your competitor map; expect a question on it.",
+   "use_link": {
+    "kind": "article",
+    "id": 7,
+    "query": ""
+   },
+   "country": "United States",
+   "wiki": "Thermostat",
+   "paywall": false,
+   "img": "img/2026-12-23-5.jpg",
+   "credit": "Photo: Wikipedia"
+  }
+ ],
+ "sections": []
+}
