@@ -1,0 +1,134 @@
+{
+ "interview": {
+  "question": "Which market should Axle enter first, Germany or Italy, and why?",
+  "answer": [
+   "Germany: grid fee reform in 2029 changes battery and home flexibility revenue.",
+   "Italy: large batteries won 12 GW, so home flexibility faces tough competition.",
+   "I would test Germany first, using my Ofgem charging and NESO market design view."
+  ]
+ },
+ "learn": {
+  "title": "Why Italy's capacity auction matters",
+  "bullets": [
+   "Italy's MACSE-style and capacity auctions pay batteries for being available, not only for trading.",
+   "In the 2028 auction, batteries won about 70% of new contracted capacity.",
+   "Location matters: a four-hour battery in the north can earn almost five times the south."
+  ],
+  "so_what": "It shows how capacity payments can favour big batteries, so Axle must prove home devices add value.",
+  "topic": "Capacity markets",
+  "wiki": "Battery storage power station",
+  "link": {
+   "kind": "wikipedia",
+   "id": 0,
+   "query": "Capacity market"
+  },
+  "img": "img/2026-12-24-4.jpg",
+  "credit": "Photo: Wikipedia"
+ },
+ "moves": [
+  {
+   "text": "Read the pv magazine story on Germany's grid fee reform; note what it means for batteries.",
+   "link": {
+    "kind": "article",
+    "id": 1,
+    "query": ""
+   }
+  },
+  {
+   "text": "Follow Axpo on LinkedIn; it is buying batteries and is a possible flexibility partner.",
+   "link": {
+    "kind": "linkedin",
+    "id": 0,
+    "query": "Axpo"
+   }
+  },
+  {
+   "text": "Search how Italy's 2028 capacity auction ranked batteries by location; prepare a two-line summary.",
+   "link": {
+    "kind": "google",
+    "id": 0,
+    "query": "Italy 2028 capacity market auction battery results north south rating"
+   }
+  }
+ ],
+ "takeaways": [
+  {
+   "emoji": "",
+   "text": "Germany's grid fee reform now charges storage, so battery and home flexibility economics change.",
+   "id": 1
+  },
+  {
+   "emoji": "",
+   "text": "Italy gave batteries 70% of new capacity, so home flexibility faces strong rivals.",
+   "id": 2
+  },
+  {
+   "emoji": "",
+   "text": "California's 745 MW home battery dispatch shows virtual power plants are maturing; cite it.",
+   "id": 7
+  }
+ ],
+ "top3": [
+  {
+   "id": 1,
+   "headline": "Germany finalises grid fee reform",
+   "bullets": [
+    "Bundesnetzagentur finalised new network charging rules starting 2029.",
+    "Batteries need a final investment decision by 31 December 2026 for transitional protection."
+   ],
+   "why": "Network charges change what flexible devices and batteries earn in Germany, a likely early Axle market.",
+   "use": "Cite this in interviews as a key Germany entry risk and opportunity.",
+   "use_link": {
+    "kind": "article",
+    "id": 1,
+    "query": ""
+   },
+   "country": "Germany",
+   "wiki": "Transmission tower",
+   "paywall": false,
+   "img": "img/2026-12-24-1.jpg",
+   "credit": ""
+  },
+  {
+   "id": 2,
+   "headline": "Italy awards 12 GW to batteries",
+   "bullets": [
+    "Batteries took about 70% of newly contracted capacity in Italy's 2028 auction.",
+    "A four-hour battery in the north can earn almost five times the south."
+   ],
+   "why": "Large batteries are winning capacity payments, raising competition and locational pricing issues for home flexibility.",
+   "use": "Mention this when asked how Italy's market compares with GB capacity market design.",
+   "use_link": {
+    "kind": "article",
+    "id": 2,
+    "query": ""
+   },
+   "country": "Italy",
+   "wiki": "Battery storage power station",
+   "paywall": false,
+   "img": "img/2026-12-24-2.jpg",
+   "credit": ""
+  },
+  {
+   "id": 7,
+   "headline": "California home batteries dispatch 745 MW",
+   "bullets": [
+    "Home batteries dispatched 745 MW in California.",
+    "This shows virtual power plants (VPPs) operating at grid scale."
+   ],
+   "why": "It is proof that aggregated home devices can deliver real grid capacity, Axle's core model.",
+   "use": "Comment on this on LinkedIn with your NESO view on flexibility.",
+   "use_link": {
+    "kind": "article",
+    "id": 7,
+    "query": ""
+   },
+   "country": "United States",
+   "wiki": "Battery storage power station",
+   "paywall": false,
+   "img": "img/2026-12-24-3.jpg",
+   "credit": "Photo: Wikipedia"
+  }
+ ],
+ "sections": []
+}
