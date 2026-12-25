@@ -1,0 +1,134 @@
+{
+ "takeaways": [
+  {
+   "emoji": "",
+   "text": "A Japanese firm dropped its virtual power plant plan, so VPP revenues are not guaranteed.",
+   "id": 9
+  },
+  {
+   "emoji": "",
+   "text": "Australia's market is getting more volatile, which helps flexibility but raises forecasting risk.",
+   "id": 13
+  },
+  {
+   "emoji": "",
+   "text": "Edison signed a 15-year battery tolling deal in Italy, so big batteries compete for flexibility value.",
+   "id": 3
+  }
+ ],
+ "top3": [
+  {
+   "id": 9,
+   "headline": "Japan firm drops virtual power plant plan",
+   "bullets": [
+    "KABU&PEACE has dropped its virtual power plant (VPP) plan.",
+    "It blamed a fall in prices."
+   ],
+   "why": "Shows VPP business cases can fail when price spreads shrink.",
+   "use": "Cite this in interviews as a risk to test in any new country.",
+   "use_link": {
+    "kind": "article",
+    "id": 9,
+    "query": ""
+   },
+   "country": "Japan",
+   "wiki": "Smart grid",
+   "paywall": false,
+   "img": "img/2026-12-25-1.jpg",
+   "credit": "Photo: Wikipedia"
+  },
+  {
+   "id": 13,
+   "headline": "Renewables make Australia's power market more volatile",
+   "bullets": [
+    "Renewables are fragmenting Australia's power market.",
+    "The market is described as volatile."
+   ],
+   "why": "Australia is a mature VPP market; volatility drives both revenue and risk.",
+   "use": "Use this as an example of how high renewables change flexibility value.",
+   "use_link": {
+    "kind": "article",
+    "id": 13,
+    "query": ""
+   },
+   "country": "Australia",
+   "wiki": "Wind farm",
+   "paywall": false,
+   "img": "img/2026-12-25-2.jpg",
+   "credit": "Photo: Wikipedia"
+  },
+  {
+   "id": 3,
+   "headline": "Edison signs 15-year Italian battery tolling deal",
+   "bullets": [
+    "Campania Battery Storage Project secured a tolling deal with Edison.",
+    "The deal runs for 15 years."
+   ],
+   "why": "Italy is a likely target market, and utilities lock in big batteries long term.",
+   "use": "Add Edison to your list of possible Italian utility partners.",
+   "use_link": {
+    "kind": "linkedin",
+    "id": 0,
+    "query": "Edison"
+   },
+   "country": "Italy",
+   "wiki": "Battery storage power station",
+   "paywall": false,
+   "img": "img/2026-12-25-3.jpg",
+   "credit": "Photo: Wikipedia"
+  }
+ ],
+ "moves": [
+  {
+   "text": "Read the Edison tolling story and note who carries price risk in a toll.",
+   "link": {
+    "kind": "article",
+    "id": 3,
+    "query": ""
+   }
+  },
+  {
+   "text": "Search for why Japan's VPP market struggles, and note two lessons for market entry.",
+   "link": {
+    "kind": "google",
+    "id": 0,
+    "query": "Japan virtual power plant market challenges 2026"
+   }
+  },
+  {
+   "text": "Follow Axle Energy on LinkedIn and comment on one recent post with your NESO view.",
+   "link": {
+    "kind": "linkedin",
+    "id": 0,
+    "query": "Axle Energy"
+   }
+  }
+ ],
+ "learn": {
+  "title": "Battery tolling agreements explained",
+  "bullets": [
+   "In a toll, an offtaker pays a fixed fee to control a battery.",
+   "The offtaker trades the battery and keeps the market revenue.",
+   "The owner gets stable income and avoids price risk."
+  ],
+  "so_what": "It shows how utilities buy flexibility, which helps you judge partner deals at Axle.",
+  "topic": "Tolling agreements",
+  "wiki": "Battery storage power station",
+  "link": {
+   "kind": "wikipedia",
+   "id": 0,
+   "query": "Battery storage power station"
+  },
+  "img": "img/2026-12-25-4.jpg",
+  "credit": "Photo: Wikipedia"
+ },
+ "interview": {
+  "question": "Why might a virtual power plant plan fail in a new country?",
+  "answer": [
+   "Price spreads can shrink, so device revenue falls below cost.",
+   "At Cornwall Insight I tested route-to-market revenue under low-price cases.",
+   "At Ofgem I saw how market rules change revenue access."
+  ]
+ },
+ "sections": []
+}
