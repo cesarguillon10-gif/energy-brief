@@ -1,0 +1,134 @@
+{
+ "interview": {
+  "question": "How would you judge if home batteries can earn well in a new market?",
+  "answer": [
+   "Start with the revenue routes: wholesale spreads, balancing and network services, as I did at Cornwall Insight.",
+   "Test access rules next: metering, aggregation and baselines, which I handled at Ofgem and NESO.",
+   "Then model revenue per device and check how fast saturation cuts it."
+  ]
+ },
+ "learn": {
+  "title": "Why Axle needs to know battery income",
+  "bullets": [
+   "Large batteries earn from price swings, reserves and capacity payments.",
+   "CAISO is California's grid operator, and its battery revenue is a global benchmark.",
+   "Revenue per kW-month lets you compare very different assets and markets."
+  ],
+  "so_what": "You can compare battery revenue across countries and size Axle's home battery upside in a new market.",
+  "topic": "Battery revenue benchmarks",
+  "wiki": "Battery storage power station",
+  "link": {
+   "kind": "article",
+   "id": 6,
+   "query": ""
+  },
+  "img": "img/2026-12-26-4.jpg",
+  "credit": "Photo: Wikipedia"
+ },
+ "moves": [
+  {
+   "text": "Comment on the Australian home battery story on LinkedIn, adding your NESO view on flexibility payments.",
+   "link": {
+    "kind": "article",
+    "id": 1,
+    "query": ""
+   }
+  },
+  {
+   "text": "Read the Modo Energy CAISO summary and note one lesson for home battery revenue.",
+   "link": {
+    "kind": "article",
+    "id": 6,
+    "query": ""
+   }
+  },
+  {
+   "text": "Follow Hydro-Québec on LinkedIn; cold-peak EV flexibility is a possible pilot theme.",
+   "link": {
+    "kind": "linkedin",
+    "id": 0,
+    "query": "Hydro-Québec"
+   }
+  }
+ ],
+ "takeaways": [
+  {
+   "emoji": "",
+   "text": "Australian home batteries earned triple tariffs in a heatwave, so proof of household flexibility value is growing.",
+   "id": 1
+  },
+  {
+   "emoji": "",
+   "text": "Quebec is testing EVs against winter peaks, so cold-climate flexibility is a new pilot idea.",
+   "id": 2
+  },
+  {
+   "emoji": "",
+   "text": "CAISO batteries earned $2.59/kW-month, so big batteries set the price bar for home flexibility.",
+   "id": 6
+  }
+ ],
+ "top3": [
+  {
+   "id": 1,
+   "headline": "Australian home batteries earn triple during heatwave",
+   "bullets": [
+    "Households earned about triple their normal energy tariff during the heat wave.",
+    "Home batteries supported the grid at peak stress."
+   ],
+   "why": "It shows home batteries can earn real money from grid stress events, which is Axle's model.",
+   "use": "Cite this in interviews as proof home flexibility pays during peak events.",
+   "use_link": {
+    "kind": "article",
+    "id": 1,
+    "query": ""
+   },
+   "country": "Australia",
+   "wiki": "Battery storage power station",
+   "paywall": false,
+   "img": "img/2026-12-26-1.jpg",
+   "credit": "Photo: Wikipedia"
+  },
+  {
+   "id": 6,
+   "headline": "California batteries earn $2.59 per kW-month",
+   "bullets": [
+    "CAISO battery earnings were $2.59/kW-month in August 2026.",
+    "Summer price volatility did not lift returns higher."
+   ],
+   "why": "This sets a benchmark that home battery revenue will be compared against in the US.",
+   "use": "Quote this figure when asked how big batteries compare with home flexibility.",
+   "use_link": {
+    "kind": "article",
+    "id": 6,
+    "query": ""
+   },
+   "country": "United States",
+   "wiki": "Battery storage power station",
+   "paywall": false,
+   "img": "img/2026-12-26-2.jpg",
+   "credit": "Photo: Wikipedia"
+  },
+  {
+   "id": 2,
+   "headline": "Quebec asks if EVs can help in extreme cold",
+   "bullets": [
+    "Hydro-Québec faces extreme cold winter peaks.",
+    "The article asks if EVs can support the grid."
+   ],
+   "why": "It is an early sign that utilities want EV flexibility in cold, winter-peaking markets.",
+   "use": "Add Hydro-Québec to your list of possible utility partners for cold-climate pilots.",
+   "use_link": {
+    "kind": "article",
+    "id": 2,
+    "query": ""
+   },
+   "country": "Canada",
+   "wiki": "Electric car",
+   "paywall": false,
+   "img": "img/2026-12-26-3.jpg",
+   "credit": "Photo: Wikipedia"
+  }
+ ],
+ "sections": []
+}
